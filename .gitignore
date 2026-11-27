@@ -1,0 +1,41 @@
+# Python & Môi trường
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+node_modules/
+
+# Thư mục phụ không thuộc Web Studio
+.agents/
+stickman-video-director/
+what-if-animation/
+what-if-studio/
+threads_pipeline/
+
+# Thư mục render tạm & đầu ra (không đẩy lên Git)
+VIDEO_HOAN_THANH/
+INPUT_THREADS/
+samples/
+studio-web/uploads/
+studio-web/outputs/
+studio-web/static/crops/
+*.log
+
+# File thực thi Windows & Test cục bộ
+cloudflared.exe
+*.mp3
+*.wav
+temp_preview.wav
+test_*.jpg
+
+# GitHub giới hạn 100MB/file (khuyến nghị <50MB/file):
+# Giữ lại 5 video nền nhẹ (<5MB) trong Git để deploy nhanh, loại trừ 6 file video dài siêu nặng (58MB - 193MB).
+# Trên web đã deploy, bạn có thể bấm nút "Tải thêm nền" hoặc chép SCP lên VPS nếu cần.
+studio-web/assets/bg/bg_baking_142e07.mp4
+studio-web/assets/bg/bg_baking_9e4843.mp4
+studio-web/assets/bg/bg_gameplay_66da2c.mp4
+studio-web/assets/bg/bg_gameplay_abe0d3.mp4
+studio-web/assets/bg/bg_nature_7b84d7.mp4
+studio-web/assets/bg/bg_satisfying_accbca.mp4

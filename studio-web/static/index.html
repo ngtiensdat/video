@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Threads TikTok Studio Pro - Tự Động Hóa 100% Theo Cây Hội Thoại</title>
+  <link rel="stylesheet" href="/static/style.css?v=20261124_minishow">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎬</text></svg>">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="badge">🌟 ZERO-EFFORT THREADS AUTOMATION</div>
+      <h1>Trình Tạo Video Threads Tự Động</h1>
+      <p class="subtitle">
+        Chỉ cần <strong>thả ảnh</strong> và chọn <strong>Nhạc + Nền + Giọng</strong>. 
+        AI sẽ tự động đọc chữ, che tên tác giả, kết nối đối thoại Nam - Nữ và dựng video chuẩn TikTok.
+      </p>
+      
+      <!-- AI MEME INTELLIGENCE STATUS & RETRAIN -->
+      <div style="display: flex; gap: 10px; align-items: center; justify-content: center; margin-top: 14px; flex-wrap: wrap;">
+        <div id="aiMemeStatusBadge" style="display: inline-flex; align-items: center; gap: 7px; padding: 6px 16px; background: rgba(99, 102, 241, 0.12); border: 1px solid rgba(99, 102, 241, 0.35); border-radius: 20px; font-size: 0.82rem; color: #c7d2fe; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">
+          <span>🧠</span>
+          <span id="aiMemeStatusText">AI Meme Intelligence: Đang nạp dữ liệu...</span>
+        </div>
+        <button type="button" id="btnTrainMemes" style="background: linear-gradient(135deg, #4f46e5, #7c3aed); color: #fff; border: 1px solid rgba(255,255,255,0.15); padding: 6px 14px; border-radius: 20px; font-size: 0.82rem; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; transition: all 0.2s; box-shadow: 0 2px 10px rgba(99, 102, 241, 0.3);" title="Chạy lại thuật toán huấn luyện AI phân tích cảm xúc tiếng Việt">
+          <span>⚡</span> Huấn luyện lại AI Meme
+        </button>
+      </div>
+    </header>
+
+    <form id="treeVideoForm">
+
+      <!-- MỤC 1: 2 NƠI THẢ ẢNH DUY NHẤT (CHỦ ĐỀ & TẤT CẢ ẢNH CÒN LẠI) -->
+      <section class="card-section">
+        <div class="section-title">
+          <span class="section-number">1</span>
+          <span>Nạp hình ảnh (Chỉ gồm 2 nơi thả ảnh: Chủ đề & Tất cả ảnh còn lại)</span>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
+          <p style="color: var(--text-muted); font-size: 0.85rem;">
+            ⚡ <strong>Tự động hóa hoàn toàn:</strong> Bạn chỉ việc thả ảnh Chủ đề vào ô 1 và thả TẤT CẢ ảnh còn lại vào ô 2. AI sẽ tự động phân loại, bo góc thẻ đơn và chia nhỏ các ảnh có nhiều reply!
+          </p>
+          <label style="cursor: pointer; display: flex; align-items: center; gap: 8px; font-size: 0.85rem; color: #38bdf8;">
+            <input type="checkbox" id="maskUserToggle" checked>
+            <span>🛡️ Tự động ẩn danh tên tài khoản & ngày giờ</span>
+          </label>
+        </div>
+
+        <div class="tree-container">
+          
+          <!-- NƠI 1: ẢNH CHỦ ĐỀ CHÍNH (TOPIC) -->
+          <div class="tree-root-card">
+            <div class="tree-root-header">
+              <span class="tree-root-title">📌 NƠI 1: ẢNH CHỦ ĐỀ (TOPIC GỐC)</span>
+              <span id="topicBadge" style="display: none;" class="drop-status-pill">✅ Đã quét xong</span>
+            </div>
+
+            <!-- Dropzone khi chưa có ảnh -->
+            <div class="dropzone-box" id="topicDropzone">
+              <input type="file" id="topicFileInput" accept="image/*" required>
+              <div class="drop-icon">📸</div>
+              <div class="drop-text">Kéo thả 1 ảnh chụp màn hình Chủ đề (Topic) vào đây</div>
+              <div class="drop-hint">AI sẽ tự động đọc chữ bằng Vision OCR (Không cần gõ tay)</div>
+            </div>
+
+            <!-- Preview khi đã thả ảnh -->
+            <div class="drop-preview-card" id="topicPreviewCard" style="display: none;">
+              <img id="topicThumb" class="drop-thumbnail" alt="Topic Thumbnail">
+              <div class="drop-info">
+                <div style="display: flex; gap: 6px; align-items: center;">
+                  <span class="drop-status-pill">✅ AI đã đọc nội dung Topic</span>
+                </div>
+                <div class="editable-text-wrapper">
+                  <div class="editable-text-header">
+                    <span class="editable-text-label">✏️ Chỉnh sửa nội dung Topic (AI sẽ đọc theo chữ này):</span>
+                  </div>
+                  <textarea id="topicTextArea" class="editable-card-text" rows="2" placeholder="Nội dung đọc của Topic..."></textarea>
+                </div>
+              </div>
+              <div class="drop-actions">
+                <button type="button" class="btn-icon" id="btnTestTopicVoice" title="Nghe thử giọng">
+                  🔊 Nghe thử
+                </button>
+                <button type="button" class="btn-icon" id="btnChangeTopic" title="Đổi ảnh khác">
+                  🔄 Đổi ảnh
+                </button>
+              </div>
+            </div>
+
+            <!-- MỤC NHỎ TÙY CHỌN: VIDEO MINH HỌA SAU TOPIC (HIỂN THỊ 3S) -->
+            <div class="topic-video-section" style="margin-top: 12px; padding: 12px 14px; background: rgba(99, 102, 241, 0.08); border: 1px dashed rgba(99, 102, 241, 0.35); border-radius: 12px;">
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                <span style="font-size: 0.85rem; font-weight: 700; color: #a5b4fc;">
+                  🎬 Video minh họa sau Chủ đề (Tùy chọn)
+                </span>
+                <span style="font-size: 0.74rem; color: #94a3b8;">
+                  Hiển thị ~3s ngay sau khi đọc xong Topic, rồi mới đến Comment
+                </span>
+              </div>
+              
+              <!-- Dropzone cho video minh họa -->
+              <label for="topicVideoFileInput" class="dropzone-box" id="topicVideoDropzone" style="display: block; padding: 16px; cursor: pointer; border: 2px dashed rgba(99, 102, 241, 0.45); background: rgba(15, 23, 42, 0.45); border-radius: 10px; position: relative;">
+                <input type="file" id="topicVideoFileInput" accept="video/mp4,video/quicktime,video/webm,video/*" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; z-index: 5;">
+                <div class="drop-icon" style="font-size: 1.6rem; margin-bottom: 2px;">🎥</div>
+                <div class="drop-text" style="font-size: 0.85rem; font-weight: 700; color: #f1f5f9;">Bấm để chọn hoặc kéo thả video minh họa (.mp4, .mov) vào đây</div>
+                <div class="drop-hint" style="font-size: 0.75rem; color: #a5b4fc; margin-top: 3px;">Dành cho bài viết có video hiện trường / clip sự việc thực tế</div>
+              </label>
+
+              <!-- Preview khi đã chọn video minh họa -->
+              <div id="topicVideoPreviewCard" style="display: none; align-items: center; justify-content: space-between; padding: 10px 14px; background: rgba(15, 23, 42, 0.85); border-radius: 8px; margin-top: 8px; border: 1px solid rgba(99, 102, 241, 0.3);">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                  <video id="topicVideoPreviewPlayer" style="width: 56px; height: 56px; object-fit: cover; border-radius: 8px; border: 1px solid rgba(255,255,255,0.15);" muted loop autoplay></video>
+                  <div>
+                    <div id="topicVideoFilename" style="font-size: 0.82rem; font-weight: 700; color: #f8fafc; max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">video.mp4</div>
+                    <div style="display: flex; align-items: center; gap: 8px; margin-top: 4px;">
+                      <span style="font-size: 0.75rem; color: #38bdf8;">⏱️ Thời lượng hiển thị:</span>
+                      <select id="topicVideoDurationSelect" style="font-size: 0.75rem; padding: 3px 8px; border-radius: 6px; background: #1e293b; color: #fff; border: 1px solid #475569;">
+                        <option value="2.0">2.0 giây</option>
+                        <option value="3.0" selected>3.0 giây (Mặc định chuẩn)</option>
+                        <option value="4.0">4.0 giây</option>
+                        <option value="5.0">5.0 giây</option>
+                        <option value="custom">Giữ nguyên độ dài video</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+                <button type="button" id="btnRemoveTopicVideo" style="background: rgba(239, 68, 68, 0.15); border: 1px solid rgba(239, 68, 68, 0.3); color: #f87171; border-radius: 6px; padding: 6px 12px; font-size: 0.75rem; font-weight: 600; cursor: pointer; transition: 0.2s;">
+                  🗑️ Xóa video
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- NƠI 2: TẤT CẢ CÁC ẢNH COMMENT & REPLY CÒN LẠI -->
+          <div class="batch-dropzone-box" style="margin-top: 6px;">
+            <div class="tree-root-header">
+              <span class="tree-root-title" style="color: #38bdf8;">
+                💬 NƠI 2: TẤT CẢ CÁC ẢNH CÒN LẠI (COMMENT & REPLIES)
+              </span>
+              <div style="display: flex; gap: 8px; align-items: center;">
+                <span id="batchCountBadge" style="display: none;" class="drop-status-pill">0 ảnh</span>
+                <button type="button" class="btn-icon" id="btnClearAllComments" style="display: none; padding: 4px 10px; font-size: 0.78rem; border-radius: 6px; border: 1px solid rgba(239, 68, 68, 0.3); color: #f87171; background: rgba(239, 68, 68, 0.08);" title="Xóa toàn bộ để chọn lại">
+                  🗑️ Xóa hết chọn lại
+                </button>
+              </div>
+            </div>
+
+            <div class="dropzone-box" id="batchDropzone" style="border-color: rgba(56, 189, 248, 0.4); background: rgba(14, 23, 42, 0.6); padding: 28px 16px;">
+              <input type="file" id="batchFileInput" multiple accept="image/*">
+              <div class="drop-icon" style="font-size: 2.4rem;">📂</div>
+              <div class="drop-text" style="font-size: 1.1rem; font-weight: 700; color: #f8fafc;">
+                Kéo thả TẤT CẢ các ảnh Comment & Reply vào đây (chọn 1 lúc nhiều file)
+              </div>
+              <div class="drop-hint" style="max-width: 620px; margin: 8px auto 0; font-size: 0.85rem; line-height: 1.4;">
+                💡 <strong>Bạn chỉ cần thả hết ảnh vào đây:</strong> Ảnh 1 comment sẽ được bo góc & ẩn danh ngay. Ảnh nào có nhiều reply sẽ được <strong>AI tự động cắt rời chia nhỏ</strong> thành từng thẻ riêng và tạo đối thoại liên kết chuẩn TikTok!
+              </div>
+            </div>
+
+            <!-- Loading indicator khi AI quét hàng loạt -->
+            <div id="batchLoadingIndicator" style="display: none; padding: 18px; background: rgba(56, 189, 248, 0.1); border-radius: 12px; border: 1.5px dashed #38bdf8; margin-top: 12px; text-align: center;">
+              <div style="font-size: 1.1rem; font-weight: 700; color: #38bdf8; margin-bottom: 6px;">
+                🤖 AI đang quét OCR & tự động chia nhỏ thẻ...
+              </div>
+              <div style="font-size: 0.85rem; color: #94a3b8;" id="batchLoadingText">
+                Đang nhận diện header và cắt ghép... Vui lòng chờ vài giây!
+              </div>
+            </div>
+          </div>
+
+          <!-- DANH SÁCH CÁC THẺ NỘI DUNG ĐÃ BÓC TÁCH (CARDS PREVIEW) -->
+          <div id="treeBranches">
+            <!-- Dynamically generated comment nodes & reply sub-nodes -->
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- MỤC 2: TÙY CHỌN VIDEO (NHẠC + NỀN + GIỌNG) -->
+      <section class="card-section">
+        <div class="section-title">
+          <span class="section-number">2</span>
+          <span>Tùy chọn: Nhạc nền + Chuyển động nền + Giọng đọc</span>
+        </div>
+
+        <!-- BANNER AI TỰ ĐỘNG GỢI Ý TÌNH HUỐNG VIDEO (NHẠC + NỀN) -->
+        <div id="aiSituationBanner" class="ai-situation-banner" style="display: none;">
+          <div class="ai-situation-header">
+            <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+              <span class="ai-situation-icon">🤖</span>
+              <span class="ai-situation-badge">AI AUTO-DIRECTOR</span>
+              <strong id="aiSituationTitle">🔥 Tình huống: Kịch tính & Drama hóng biến</strong>
+            </div>
+            <span id="aiSituationConfidence" class="ai-confidence-pill">Độ tin cậy: 95%</span>
+          </div>
+          <p id="aiSituationReason" class="ai-situation-reason">
+            AI phát hiện các từ khóa bức xúc & tranh cãi: "vô ý thức", "xới tung", "quán ăn" ➔ Đã tự động chọn nhạc kịch tính & video nền lôi cuốn!
+          </p>
+          <div class="ai-situation-pills">
+            <span class="ai-rec-pill">🎵 Nhạc đề xuất: <strong id="aiRecBgmName">Sneaky Drama</strong></span>
+            <span class="ai-rec-pill">🎬 Nền đề xuất: <strong id="aiRecBgName">Minecraft Parkour Clean</strong></span>
+            <button type="button" id="btnReapplyAiRec" class="btn-reapply-ai" title="Bấm để áp dụng lại gợi ý nhạc và nền của AI">
+              ⚡ Áp dụng gợi ý này
+            </button>
+          </div>
+        </div>
+
+        <!-- Thể loại nội dung -->
+        <label>Kiểu nội dung & Thể loại (Bấm để AI tự gợi ý nhạc và nền tương ứng):</label>
+        <div class="category-pills" id="categoryPills">
+          <!-- Loaded via API -->
+        </div>
+
+        <div class="options-grid">
+          
+          <!-- Cột 1: Giọng đọc AI -->
+          <div class="option-card">
+            <div class="option-card-title">🎙️ Giọng đọc đối thoại</div>
+            
+            <label for="voiceSelect">Giọng dẫn chuyện chính:</label>
+            <select id="voiceSelect">
+              <option value="vi-VN-HoaiMyNeural" selected>Hoài My (Nữ truyền cảm, cuốn hút - Mẫu @threadscity)</option>
+              <option value="vi-VN-NamMinhNeural">Nam Minh (Nam trẻ, tự nhiên - Mẫu @daothreads)</option>
+            </select>
+
+            <label for="voiceRate" style="margin-top: 10px;">Tốc độ đọc:</label>
+            <select id="voiceRate">
+              <option value="+0%">Bình thường (1.0x)</option>
+              <option value="+25%">Nhanh nhẹ (1.25x)</option>
+              <option value="+50%" selected>Tốc độ 1.5x (+50% - Chuẩn TikTok Đề xuất)</option>
+              <option value="+60%">Tốc độ 1.6x (+60%)</option>
+              <option value="+75%">Tốc độ 1.75x (+75%)</option>
+              <option value="+85%">Tốc độ 1.85x (+85%)</option>
+              <option value="+100%">Tốc độ 2.0x (+100% - Siêu tốc)</option>
+            </select>
+
+            <p style="font-size: 0.78rem; color: #38bdf8; margin-top: 10px; line-height: 1.4;">
+              ⚡ <strong>AI Adaptive Pacing:</strong> Text càng dài AI đọc càng nhanh (tự động tăng tốc từ 1.5x lên đến 2.0x cho các câu dài), video luôn cuốn hút, không bị lê thê!<br>
+              💡 <strong>Tự động kết nối đối thoại:</strong> Khi comment có reply, AI sẽ tự động đổi sang giọng đối lập kèm chuông <strong>Ding 🔔</strong> để tạo cuộc trò chuyện thực tế!
+            </p>
+          </div>
+
+          <!-- Cột 2: Nhạc nền BGM -->
+          <div class="option-card">
+            <div class="option-card-title">🎵 Nhạc nền nhẹ nhàng</div>
+
+            <label for="bgmSelect">Bài nhạc nền:</label>
+            <div style="display: flex; gap: 8px;">
+              <select id="bgmSelect" style="flex: 1;">
+                <!-- Loaded via API -->
+              </select>
+              <button type="button" class="btn-icon" id="btnPreviewBgm">
+                <span id="bgmPlayIcon">▶️</span>
+              </button>
+              <audio id="bgmAudioPlayer" style="display: none;"></audio>
+            </div>
+
+            <label for="bgmVolume" style="margin-top: 12px;">Độ lớn nhạc nền (Ducking):</label>
+            <div class="slider-group">
+              <input type="range" id="bgmVolume" min="-30" max="-12" value="-22" step="1">
+              <span id="bgmVolumeLabel" style="font-size: 0.8rem; color: var(--accent-cyan); font-weight: 700; white-space: nowrap;">-22 dB (Êm dịu)</span>
+            </div>
+
+            <label style="margin-top: 10px; font-size: 0.8rem;">Hoặc tải nhạc riêng (.mp3):</label>
+            <input type="file" id="customBgmInput" accept="audio/mp3,audio/mpeg" style="margin-top: 4px; font-size: 0.75rem;">
+          </div>
+
+          <!-- Cột 3: Chuyển động nền -->
+          <div class="option-card">
+            <div class="option-card-title">✨ Chuyển động nền (Motion)</div>
+
+            <label for="bgSelect">Video nền từ kho:</label>
+            <select id="bgSelect">
+              <!-- Loaded via API -->
+            </select>
+
+            <!-- KHỐI TẢI NỀN THEO CHỦ ĐỀ MỚI -->
+            <div style="margin-top: 14px; padding: 12px; background: rgba(99, 102, 241, 0.08); border: 1px solid rgba(99, 102, 241, 0.25); border-radius: 10px;">
+              <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px;">
+                <span style="font-size: 0.82rem; font-weight: 700; color: #a78bfa;">📥 Tải nền theo chủ đề mới:</span>
+              </div>
+              <div style="display: flex; gap: 6px; margin-bottom: 6px;">
+                <select id="bgThemeSelect" style="flex: 1; font-size: 0.78rem; padding: 6px 8px;">
+                  <option value="nature">🌲 Thiên nhiên (Rừng núi, biển, mưa...)</option>
+                  <option value="baking">🎂 Làm bánh (Bánh kem, nướng bánh...)</option>
+                  <option value="cooking">🍳 Nấu ăn (Món ngon, pha chế...)</option>
+                  <option value="gameplay">🎮 Chơi game (Minecraft, Subway...)</option>
+                  <option value="satisfying">💆 Thư giãn / ASMR (Cắt xà phòng...)</option>
+                  <option value="custom">🔍 Tự gõ từ khóa tìm kiếm...</option>
+                  <option value="url">🔗 Dán link trực tiếp (Shorts/TikTok)...</option>
+                </select>
+                <button type="button" id="btnDownloadBg" style="padding: 6px 12px; background: linear-gradient(135deg, #6366f1, #8b5cf6); border: none; border-radius: 8px; color: #fff; font-size: 0.78rem; font-weight: 700; cursor: pointer; white-space: nowrap; transition: 0.2s;">
+                  ⚡ Tải & Lưu
+                </button>
+              </div>
+              <input type="text" id="bgCustomInput" placeholder="Nhập từ khóa (vd: lofi room, xe đua) hoặc link..." style="display: none; width: 100%; font-size: 0.78rem; padding: 6px 8px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.15); background: rgba(0,0,0,0.3); color: #fff; margin-bottom: 6px;">
+              <div id="bgDownloadMsg" style="display: none; font-size: 0.75rem; color: #38bdf8; line-height: 1.3;"></div>
+            </div>
+
+            <label style="margin-top: 12px; font-size: 0.8rem;">Hoặc tải video nền riêng từ máy (.mp4):</label>
+            <input type="file" id="customBgInput" accept="video/mp4" style="margin-top: 4px; font-size: 0.75rem;">
+            <p style="font-size: 0.75rem; color: var(--text-dim); margin-top: 4px;">
+              (Tự động lặp lại liên tục và co giãn chuẩn TikTok 9:16)
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- NÚT BẮT ĐẦU TẠO VIDEO TO -->
+      <div class="action-box">
+        <button type="submit" class="btn-generate" id="btnSubmit">
+          <span>🚀</span>
+          <span>AI TỰ ĐỘNG TẠO VIDEO TIKTOK (CHỈ CẦN THẢ ẢNH)</span>
+        </button>
+      </div>
+
+    </form>
+
+    <!-- THANH TIẾN ĐỘ THỜI GIAN THỰC -->
+    <div class="progress-box" id="progressBox">
+      <div class="progress-header">
+        <span id="progressStatus">Đang khởi động hệ thống AI...</span>
+        <span id="progressPct">0%</span>
+      </div>
+      <div class="progress-bar-bg">
+        <div class="progress-bar-fill" id="progressBarFill"></div>
+      </div>
+      <div class="progress-msg" id="progressSub">Hệ thống đang quét chữ OCR và lọc sạch username...</div>
+
+      <!-- NÚT HỦY TIẾN TRÌNH ĐANG CHẠY -->
+      <div style="margin-top: 18px; text-align: center;">
+        <button type="button" id="btnCancelProcess" class="btn-cancel-process">
+          <span>🛑</span>
+          <span>HỦY TIẾN TRÌNH ĐANG CHẠY</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- KẾT QUẢ VIDEO HOÀN THÀNH -->
+    <div class="result-box" id="resultBox">
+      <h2 style="color: #22c55e; margin-bottom: 12px;">🎉 Video Đã Render Thành Công!</h2>
+      <video id="finalVideoPlayer" class="result-video" controls playsinline></video>
+      <div style="display: flex; gap: 14px; justify-content: center; align-items: center; margin-top: 18px;">
+        <a id="btnDownloadVideo" class="btn-download" download="threads_tiktok.mp4" href="#">
+          <span>⬇️</span> Tải Video Về Máy (.mp4)
+        </a>
+      </div>
+      <p style="color: var(--text-dim); font-size: 0.85rem; margin-top: 12px;">
+        📁 Video đã được tự động lưu vào: <code>E:\VIDEO AI\VIDEO_HOAN_THANH\</code>
+      </p>
+
+      <!-- TRÌNH CHỈNH SỬA PHÂN CẢNH CAPCUT TIMELINE -->
+      <div id="capcutEditor" class="capcut-editor-container" style="display: none;">
+        <div class="capcut-header">
+          <div class="capcut-title-row" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
+            <div style="display: flex; align-items: center; gap: 10px;">
+              <span class="capcut-badge">✂️ CapCut Timeline</span>
+              <h3>Trình Chỉnh Sửa Phân Cảnh (Storyboard Editor)</h3>
+            </div>
+            <div style="display: flex; align-items: center; gap: 8px;">
+              <span style="font-size: 0.78rem; color: #86efac; background: rgba(34, 197, 94, 0.12); padding: 4px 12px; border-radius: 12px; border: 1px solid rgba(34, 197, 94, 0.3);">🧠 Tự học gu thẩm mỹ khi bạn đổi meme</span>
+            </div>
+          </div>
+          <p class="capcut-desc">
+            Xem lại từng khung hình quan trọng: Bạn có thể sửa trực tiếp lời thoại (Text), đổi Meme cho từng câu hoặc đổi giọng đọc. Sau đó nhấn <strong>⚡ TẠO LẠI VIDEO THEO CHỈNH SỬA</strong> để hệ thống render lại siêu tốc mà không cần tải lại ảnh!
+          </p>
+        </div>
+
+        <!-- Danh sách các phân cảnh (Clips / Scenes) -->
+        <div id="capcutScenesList" class="capcut-scenes-list">
+          <!-- Được sinh tự động từ Storyboard API -->
+        </div>
+
+        <!-- Khối hành động Tạo Lại Video -->
+        <div class="capcut-actions-row">
+          <button type="button" id="btnReRender" class="btn-rerender">
+            <span>⚡</span>
+            <span>TẠO LẠI VIDEO THEO CHỈNH SỬA (QUICK RE-RENDER)</span>
+          </button>
+          <div id="reRenderStatusMsg" style="display: none; font-size: 0.85rem; color: #38bdf8; font-weight: 600;"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- MODAL MINI SHOW XEM & CHỌN MEME TRỰC QUAN THEO TÌNH HUỐNG -->
+  <div id="memeMiniShowModal" class="minishow-modal-overlay" style="display: none;">
+    <div class="minishow-modal-content">
+      <div class="minishow-modal-header">
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <span style="font-size: 1.6rem;">🖼️</span>
+          <div>
+            <h3 style="margin: 0; font-size: 1.15rem; color: #fff;">Kho Meme Trực Quan (Mini Show)</h3>
+            <span id="miniShowTargetSceneLabel" style="font-size: 0.78rem; color: #38bdf8; font-weight: 600;">Đang chọn cho: Phân cảnh #1</span>
+          </div>
+        </div>
+        <button type="button" id="btnCloseMiniShow" class="minishow-close-btn" title="Đóng Mini Show">✕</button>
+      </div>
+
+      <!-- THANH TÌM KIẾM & LỌC TÌNH HUỐNG -->
+      <div class="minishow-toolbar">
+        <div class="minishow-search-box">
+          <span>🔍</span>
+          <input type="text" id="miniShowSearchInput" placeholder="Tìm theo tên meme, cảm xúc (bất lực, cười, khóc, toang, hỏi chấm, chad, ngượng)...">
+          <button type="button" id="btnClearMiniShowSearch" style="display: none; background: transparent; border: none; color: #94a3b8; cursor: pointer;">✕</button>
+        </div>
+        <div class="minishow-category-pills" id="miniShowCategoryPills">
+          <!-- Render danh mục tình huống tự động -->
+        </div>
+      </div>
+
+      <!-- LƯỚI ẢNH MEME (MINI SHOW GRID) -->
+      <div class="minishow-grid-container">
+        <div id="miniShowGrid" class="minishow-grid">
+          <!-- Sinh tự động từ danh mục meme -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js?v=20261124_situation_ai"></script>
+</body>
+</html>

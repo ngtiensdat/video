@@ -1,0 +1,29 @@
+# Bỏ qua các file không cần đóng gói vào Docker Image
+.git/
+.agents/
+__pycache__/
+*.pyc
+*.pyo
+*.bat
+cloudflared.exe
+start_tunnel.py
+
+# Bỏ qua thư mục tạm và file output cũ trên máy cá nhân
+VIDEO_HOAN_THANH/
+INPUT_THREADS/
+samples/
+studio-web/uploads/
+studio-web/outputs/
+studio-web/static/crops/
+studio-web/__pycache__/
+studio-web/test_*.py
+studio-web/check_*.py
+
+# Bỏ qua các script phụ ở thư mục gốc
+stickman-video-director/
+what-if-animation/
+what-if-studio/
+*.mp3
+*.wav
+*.jpg
+*.png

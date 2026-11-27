@@ -1,0 +1,16 @@
+services:
+  video-studio:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: threads-tiktok-studio
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - AUTO_CLEANUP_HOURS=6
+    volumes:
+      # Lưu giữ thư viện meme, nhạc nền, video nền bền vững khi cập nhật container
+      - ./studio-web/assets:/app/studio-web/assets
+      - ./VIDEO_HOAN_THANH:/app/VIDEO_HOAN_THANH

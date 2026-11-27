@@ -1,0 +1,4606 @@
+{
+  "version": "9.0 Trained DeepContext Edition",
+  "system_description": "Cơ sở tri thức và mô hình tự học của AI Meme Director: Kho meme biểu tượng chuẩn quốc tế (65+ meme), 100% không dùng emoji icon, kích thước chuẩn ~800px, tuyệt đối không che thẻ bài đã cắt.",
+  "situations": {
+    "TOPIC_INQUIRY": {
+      "name": "Mở đầu Thắc mắc / Đặt vấn đề",
+      "description": "Câu hỏi chủ đề, tình huống giả định, điều bí ẩn cần giải đáp nhằm kích thích trí tò mò của người xem.",
+      "dialogue_role": "ROOT_TOPIC",
+      "typical_patterns": [
+        "góc thắc mắc",
+        "cho mình hỏi",
+        "tại sao",
+        "vì sao",
+        "sao lại",
+        "liệu",
+        "con người rơi từ",
+        "bao nhiêu",
+        "ai biết",
+        "thế nào"
+      ],
+      "recommended_memes": [
+        "meme_confused_spongebob",
+        "meme_roll_safe",
+        "meme_monkey_puppet",
+        "meme_futurama_fry",
+        "meme_charlie_conspiracy",
+        "meme_pepe_thinking",
+        "meme_the_rock_eyebrow_hd",
+        "meme_third_world_skeptical"
+      ],
+      "recommended_sfx": "sfx_huh.mp3",
+      "intensity_default": 1
+    },
+    "FACT_SCIENCE": {
+      "name": "Phân tích Khoa học / Số liệu thực tế",
+      "description": "Bình luận giải thích chuyên môn, trích dẫn số liệu cụ thể (mét, tầng, vận tốc, nghiên cứu y khoa, vật lý).",
+      "dialogue_role": "LOGICAL_EXPLANATION",
+      "typical_patterns": [
+        "theo nghiên cứu",
+        "khoa học",
+        "nghiên cứu",
+        "thực tế",
+        "lý thuyết",
+        "phân tích",
+        "chứng minh",
+        "vận tốc",
+        "tính toán",
+        "mét",
+        "tầng",
+        "khoảng"
+      ],
+      "recommended_memes": [
+        "meme_you_know_scientist",
+        "meme_expanding_brain",
+        "meme_tuxedo_pooh",
+        "meme_gus_fring_same",
+        "meme_megamind_peeking",
+        "meme_change_my_mind",
+        "meme_they_same_picture"
+      ],
+      "recommended_sfx": null,
+      "intensity_default": 1
+    },
+    "DEBATE_ROAST": {
+      "name": "Cà khịa / Bắt bẻ / Phản biện mỉa mai",
+      "description": "Người bình luận phản bác lại câu nói trước bằng giọng điệu châm biếm, bắt lỗi đối phương hoặc mỉa mai sự ngớ ngẩn.",
+      "dialogue_role": "REPLY_COUNTER_ATTACK",
+      "typical_patterns": [
+        "oc cố tình",
+        "cố tình không hiểu",
+        "cà khịa",
+        "khịa",
+        "bcuoi",
+        "buồn cười",
+        "não",
+        "ngu",
+        "chửi",
+        "hề hước",
+        "bựa",
+        "trêu",
+        "chọc",
+        "ảo thật đấy",
+        "hả"
+      ],
+      "recommended_memes": [
+        "meme_huh_cat",
+        "meme_trade_offer"
+      ],
+      "recommended_sfx": null,
+      "intensity_default": 2
+    },
+    "HYSTERICAL_LAUGH": {
+      "name": "Hài hước tột độ / Cười không ngậm được mồm",
+      "description": "Điểm punchline cực đắt, trò đùa quá bựa hoặc câu chốt hạ làm cả thread bật cười ngả nghiêng.",
+      "dialogue_role": "PUNCHLINE_CLIMAX",
+      "typical_patterns": [
+        "buồn cười vcl",
+        "bcuoi vcl",
+        "cười ỉa",
+        "cười vỡ bụng",
+        "cười bò",
+        "cười ngất",
+        "đau ruột",
+        "chết cười",
+        "kekw",
+        "ngỏm r thì k có quan tâm",
+        "hài vãi"
+      ],
+      "recommended_memes": [
+        "meme_popcat",
+        "meme_dicaprio_laugh_hd",
+        "meme_pepe_laugh",
+        "meme_kekw",
+        "meme_laughing_leo_django",
+        "meme_inhaling_seagull",
+        "meme_oprah_you_get_a",
+        "meme_friendship_ended_mudasir",
+        "meme_three_headed_dragon",
+        "meme_blank_nut_button",
+        "meme_bugs_bunny_communist",
+        "meme_marked_safe_from",
+        "meme_yall_got_any_more",
+        "meme_zoidberg_why_not",
+        "meme_xzibit_yo_dawg",
+        "meme_look_at_all_these_chickens"
+      ],
+      "recommended_sfx": "sfx_laugh_quack.mp3",
+      "intensity_default": 3,
+      "training_examples_count": 25
+    },
+    "AWKWARD_SELF_OWN": {
+      "name": "Quê độ / Cạn lời / Biến thành trò hề",
+      "description": "Tình huống xấu hổ, ngượng chín mặt, phát ngôn ngớ ngẩn bị bóc mẽ hoặc cạn lời bất lực.",
+      "dialogue_role": "CRINGE_MOMENT",
+      "typical_patterns": [
+        "bó tay",
+        "bất lực",
+        "chui xuống đất",
+        "chán chả buồn nói",
+        "chịu",
+        "chột dạ",
+        "cringe",
+        "cười gượng",
+        "cạn lời",
+        "e thẹn",
+        "hết cứu",
+        "làm màu",
+        "mắc cỡ",
+        "ngượng",
+        "ngại ngùng",
+        "quê",
+        "quê vãi",
+        "quê xệ",
+        "quê độ",
+        "quỳ",
+        "rùng mình",
+        "sượng sùng",
+        "sượng trân",
+        "xấu hổ",
+        "đơn giản thế mà",
+        "đỏ mặt",
+        "độn thổ"
+      ],
+      "recommended_memes": [
+        "meme_party_wojak_corner",
+        "meme_socially_awkward_penguin",
+        "meme_awkward_side_eye_dog",
+        "meme_polite_cat_awkward",
+        "meme_michael_scott_cringe",
+        "meme_wojak_crying_mask",
+        "meme_peepo_shy",
+        "meme_picard_facepalm",
+        "meme_awkward_seal",
+        "meme_homer_bushes",
+        "meme_sad_pablo_escobar",
+        "meme_hide_the_pain_harold",
+        "meme_this_is_fine",
+        "meme_wojak_despair_hd",
+        "meme_woman_yelling_cat",
+        "meme_uno_draw_25",
+        "meme_two_buttons_sweat",
+        "meme_panik_kalm_panik",
+        "meme_cheems",
+        "meme_mother_pool",
+        "meme_waiting_skeleton",
+        "meme_types_of_headaches",
+        "meme_bad_luck_brian",
+        "meme_clown_makeup"
+      ],
+      "recommended_sfx": "sfx_bruh.mp3",
+      "intensity_default": 2
+    },
+    "SHOCK_PLOT_TWIST": {
+      "name": "Bất ngờ / Sốc nặng / Quay xe / Biến cố",
+      "description": "Câu chuyện rẽ hướng đột ngột, tiết lộ một sự thật ghê rợn, tai nạn chấn động hoặc tình tiết không ai ngờ tới.",
+      "dialogue_role": "PLOT_TWIST",
+      "typical_patterns": [
+        "vãi",
+        "kinh vãi",
+        "nát người",
+        "nổ não",
+        "điên máu",
+        "chấn động",
+        "ảo thật",
+        "không ngờ",
+        "kinh dị",
+        "kinh hoàng",
+        "sang chấn",
+        "plot twist",
+        "quay xe",
+        "đột nhiên"
+      ],
+      "recommended_memes": [
+        "meme_undertaker_behind_aj",
+        "meme_whisper_goosebumps",
+        "meme_the_rock_driving",
+        "meme_george_bush_whisper_shock",
+        "meme_surprised_pikachu_hd"
+      ],
+      "recommended_sfx": "sfx_vine_boom.mp3",
+      "intensity_default": 3,
+      "training_examples_count": 5
+    },
+    "CHAD_FLEX": {
+      "name": "Bản lĩnh / Phản xạ đỉnh cao / Out trình",
+      "description": "Bình luận tôn vinh kỹ năng, sự tự tin, phản xạ đẳng cấp hoặc phong thái điềm tĩnh trước sóng gió.",
+      "dialogue_role": "RESPECT_MOMENT",
+      "typical_patterns": [
+        "vip",
+        "đẳng cấp",
+        "bản năng",
+        "out trình",
+        "quá gắt",
+        "10 điểm",
+        "cháy",
+        "đỉnh chóp",
+        "cao thủ",
+        "uy tín",
+        "thug life",
+        "giga chad",
+        "bản lĩnh",
+        "kịp xoay"
+      ],
+      "recommended_memes": [
+        "meme_gigachad_hd",
+        "meme_buff_doge_hd",
+        "meme_epic_handshake",
+        "meme_absolute_cinema",
+        "meme_dicaprio_cheers",
+        "meme_walter_white_heisenberg",
+        "meme_drake_hotline_hd",
+        "meme_thug_life",
+        "meme_shrek_hd"
+      ],
+      "recommended_sfx": "sfx_vine_boom.mp3",
+      "intensity_default": 2
+    },
+    "SERIOUS_EMPATHY": {
+      "name": "Chữa lành / An ủi / Chia buồn (VÙNG CẤM HÀI HƯỚC)",
+      "description": "Bình luận chia sẻ nỗi đau, khuyên nhủ nạn nhân, động viên vượt qua bế tắc, nhắc nhở về giá trị cuộc sống.",
+      "dialogue_role": "EMPATHY_SHIELD",
+      "typical_patterns": [
+        "chia buồn",
+        "tội nghiệp",
+        "tự sát",
+        "tự tử",
+        "đừng nghĩ quẩn",
+        "khó khăn gì cũng sẽ",
+        "vượt qua",
+        "ở bên bạn",
+        "tặng bạn",
+        "cái ôm",
+        "cố lên bạn",
+        "đừng khóc"
+      ],
+      "recommended_memes": [
+        "meme_soldier_protecting_child",
+        "meme_two_guys_bus",
+        "meme_popcat",
+        "meme_cat_jam",
+        "meme_crying_cat"
+      ],
+      "recommended_sfx": null,
+      "intensity_default": 0,
+      "safety_locked": true
+    }
+  },
+  "audio_rules": {
+    "cooldown_s": 20.0,
+    "max_sfx_per_video": 2,
+    "volume_normalized_dbfs": -18.0,
+    "principles": [
+      "Audio Hygiene: Visual meme xuất hiện sau mỗi cmt/reply, nhưng SFX âm thanh được kiểm soát cực kỳ nghiêm ngặt.",
+      "Chống spam: Tối đa 1-2 SFX punchline đắt nhất toàn video (Cường độ Level 2-3), giãn cách >= 20s.",
+      "Giọng đọc là linh hồn: Giữ cho giọng đọc luôn nổi bật và sắc nét, không bị tiếng động lấn át."
+    ]
+  },
+  "learned_slang_lexicon": {
+    "vcl": {
+      "category": "INTENSIFIER_HUMOR",
+      "weight": 2.0
+    },
+    "oc": {
+      "category": "DEBATE_ROAST",
+      "weight": 1.8
+    },
+    "ngỏm": {
+      "category": "HYSTERICAL_LAUGH",
+      "weight": 1.5
+    },
+    "hẹo": {
+      "category": "HYSTERICAL_LAUGH",
+      "weight": 1.2
+    },
+    "chít": {
+      "category": "SLANG_DEATH",
+      "weight": 1.0
+    },
+    "bcuoi": {
+      "category": "HYSTERICAL_LAUGH",
+      "weight": 1.5
+    },
+    "vip": {
+      "category": "CHAD_FLEX",
+      "weight": 2.0
+    },
+    "điên máu": {
+      "category": "SHOCK_PLOT_TWIST",
+      "weight": 2.0
+    },
+    "nát người": {
+      "category": "SHOCK_PLOT_TWIST",
+      "weight": 2.5
+    },
+    "quay xe": {
+      "category": "SHOCK_PLOT_TWIST",
+      "weight": 2.0
+    },
+    "hết cứu": {
+      "category": "AWKWARD_SELF_OWN",
+      "weight": 2.0
+    },
+    "quê độ": {
+      "category": "AWKWARD_SELF_OWN",
+      "weight": 2.5
+    },
+    "nhiều": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "đứa": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "tình": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "không": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "hiểu": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "trl": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "buồn": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "cười": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "haha": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "cao": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "60m": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "tầng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "chung": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "duy": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "xoay": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "chân": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "xuống": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "đấy": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "nhảy": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "chết": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "trúng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "bạn": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "dưới": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "làm": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "vong": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "nghe": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "điên": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "máu": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "thật": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "vãi": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "này": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "anime": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "hay": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "manga": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "cũng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "những": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "cảnh": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "thì": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "quan": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "tâm": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "ảnh": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "đâu": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 15:57:35"
+    },
+    "nhiêu": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "mất": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "khoảng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "chạm": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "đất": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "bro": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "kịp": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "hơi": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "chắc": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "bản": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "năng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "thôi": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "xem": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "thấy": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "đau": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "đớn": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "rồi": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "ngoài": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "đời": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "gấp": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "bội": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:06:46"
+    },
+    "trả": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:28:52"
+    },
+    "lời": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:28:52"
+    },
+    "tay": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-20 16:28:52"
+    },
+    "trẻ": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "con": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "giờ": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "thức": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "chúng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "mày": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "lotte": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "đây": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "vừa": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "bẩn": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "leo": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "trèo": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "còn": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "gào": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "thét": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "đến": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "chịu": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "các": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "tao": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "từng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "nhân": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "viên": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "trong": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "hoàn": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "sắp": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "phát": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "nhắc": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "nhở": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "trực": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "tiếp": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "người": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "xui": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "dính": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "complain": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "luôn": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "chỉ": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "ước": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "khách": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "nào": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "nhà": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "hàng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "mấy": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:25:45"
+    },
+    "cắm": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:39:22"
+    },
+    "đầu": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:39:22"
+    },
+    "tỏi": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:39:22"
+    },
+    "ngay": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:39:22"
+    },
+    "nhé": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:39:22"
+    },
+    "chuẩn": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:40:43"
+    },
+    "bác": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:40:43"
+    },
+    "rơi": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:40:43"
+    },
+    "hối": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:40:43"
+    },
+    "hận": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:40:43"
+    },
+    "mét": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:52:20"
+    },
+    "cần": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:52:20"
+    },
+    "với": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:52:20"
+    },
+    "thánh": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:52:20"
+    },
+    "quá": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:52:20"
+    },
+    "đỉnh": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:52:20"
+    },
+    "nóc": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:52:20"
+    },
+    "kịch": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:52:20"
+    },
+    "trần": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:52:20"
+    },
+    "đấng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:52:20"
+    },
+    "tối": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:52:20"
+    },
+    "thượng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:52:20"
+    },
+    "gigachad": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 17:52:20"
+    },
+    "tâng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 22:20:33"
+    },
+    "nvien": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 22:20:33"
+    },
+    "nta": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 22:20:33"
+    },
+    "vậy": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 22:33:56"
+    },
+    "mài": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-21 22:33:56"
+    },
+    "thề": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "ông": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "chìm": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "nữa": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "nhưng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "nếu": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "ổng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "xuất": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "hiện": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "trên": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "sóng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "cái": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "chưa": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "mọi": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "chẳng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "qua": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "nay": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "phốt": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "khác": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "iắm": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "nên": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "thoi": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "chứ": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "dài": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "vẫn": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "biết": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "của": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "tóm": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "lại": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "sao": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "cộng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "đồng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "mạng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "đào": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "hành": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "động": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "thân": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "thiết": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "mức": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "trước": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "phạm": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "pháp": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "luật": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "điêu": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-23 15:32:56"
+    },
+    "quê": {
+      "category": "AWKWARD_SELF_OWN",
+      "weight": 2.5
+    },
+    "xấu hổ": {
+      "category": "AWKWARD_SELF_OWN",
+      "weight": 2.5
+    },
+    "ngượng": {
+      "category": "AWKWARD_SELF_OWN",
+      "weight": 2.5
+    },
+    "cringe": {
+      "category": "AWKWARD_SELF_OWN",
+      "weight": 2.5
+    },
+    "độn thổ": {
+      "category": "AWKWARD_SELF_OWN",
+      "weight": 2.5
+    },
+    "đỏ mặt": {
+      "category": "AWKWARD_SELF_OWN",
+      "weight": 2.5
+    },
+    "liếm": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "cảm": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "giác": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "hết": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "địa": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "tui": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "yêu": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "nói": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "bút": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "phờ": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "lai": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "nước": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "cách": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "cho": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "mới": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "lớn": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "khô": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "non": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "giật": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "nôi": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "kiểm": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "soát": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "được": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "bao": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "cùng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "team": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "dùng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "ngược": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "bình": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "thường": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "rất": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "thích": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "biểu": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "đàn": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "mình": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "lòng": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    },
+    "anh": {
+      "category": "CONTEXTUAL_SLANG",
+      "weight": 1.2,
+      "learned_at": "2026-11-24 16:18:51"
+    }
+  },
+  "learning_history": [
+    {
+      "timestamp": "2026-11-20 15:57:35",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "Dấu hỏi chấm 3D đỏ",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mọt sách kính cận 3D (Theo nghiên cứu)",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "CHAD_FLEX",
+          "intensity": 2,
+          "has_sfx": false
+        },
+        {
+          "meme": "Pikachu há hốc mồm kinh ngạc",
+          "situation": "SHOCK_PLOT_TWIST",
+          "intensity": 2,
+          "has_sfx": true
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 42
+    },
+    {
+      "timestamp": "2026-11-20 16:06:46",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "Dấu hỏi chấm 3D đỏ",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mọt sách kính cận 3D (Theo nghiên cứu)",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Pepe ôm bụng cười",
+          "situation": "DEBATE_ROAST",
+          "intensity": 2,
+          "has_sfx": false
+        },
+        {
+          "meme": "GigaChad cực ngầu",
+          "situation": "CHAD_FLEX",
+          "intensity": 2,
+          "has_sfx": false
+        },
+        {
+          "meme": "Pikachu há hốc mồm kinh ngạc",
+          "situation": "SHOCK_PLOT_TWIST",
+          "intensity": 2,
+          "has_sfx": true
+        }
+      ],
+      "new_terms_learned": 21
+    },
+    {
+      "timestamp": "2026-11-20 16:09:42",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "Dấu hỏi chấm 3D đỏ",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mọt sách kính cận 3D (Theo nghiên cứu)",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Pepe ôm bụng cười",
+          "situation": "DEBATE_ROAST",
+          "intensity": 2,
+          "has_sfx": false
+        },
+        {
+          "meme": "GigaChad cực ngầu",
+          "situation": "CHAD_FLEX",
+          "intensity": 2,
+          "has_sfx": false
+        },
+        {
+          "meme": "Pikachu há hốc mồm kinh ngạc",
+          "situation": "SHOCK_PLOT_TWIST",
+          "intensity": 2,
+          "has_sfx": true
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 0
+    },
+    {
+      "timestamp": "2026-11-20 16:18:11",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "Dấu hỏi chấm 3D đỏ",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mọt sách kính cận 3D (Theo nghiên cứu)",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "CHAD_FLEX",
+          "intensity": 2,
+          "has_sfx": false
+        },
+        {
+          "meme": "Pikachu há hốc mồm kinh ngạc",
+          "situation": "SHOCK_PLOT_TWIST",
+          "intensity": 2,
+          "has_sfx": true
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 0
+    },
+    {
+      "timestamp": "2026-11-20 16:28:52",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "Dấu hỏi chấm 3D đỏ",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mọt sách kính cận 3D (Theo nghiên cứu)",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Leonardo DiCaprio cười nham hiểm ly rượu",
+          "situation": "DEBATE_ROAST",
+          "intensity": 3,
+          "has_sfx": false
+        },
+        {
+          "meme": "GigaChad cực ngầu",
+          "situation": "CHAD_FLEX",
+          "intensity": 2,
+          "has_sfx": false
+        },
+        {
+          "meme": "Pikachu há hốc mồm kinh ngạc",
+          "situation": "SHOCK_PLOT_TWIST",
+          "intensity": 2,
+          "has_sfx": true
+        }
+      ],
+      "new_terms_learned": 3
+    },
+    {
+      "timestamp": "2026-11-20 16:32:29",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "Dấu hỏi chấm 3D đỏ",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính lúp soi xét 3D",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mọt sách kính cận 3D (Theo nghiên cứu)",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Leonardo DiCaprio cười nham hiểm ly rượu",
+          "situation": "DEBATE_ROAST",
+          "intensity": 3,
+          "has_sfx": false
+        },
+        {
+          "meme": "Pikachu há hốc mồm kinh ngạc",
+          "situation": "SHOCK_PLOT_TWIST",
+          "intensity": 2,
+          "has_sfx": true
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "SERIOUS_EMPATHY",
+          "intensity": 0,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo khóc giơ like an ủi",
+          "situation": "SERIOUS_EMPATHY",
+          "intensity": 0,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "CHAD_FLEX",
+          "intensity": 2,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt ôm mặt hét sốc 3D",
+          "situation": "SHOCK_PLOT_TWIST",
+          "intensity": 2,
+          "has_sfx": false
+        },
+        {
+          "meme": "Con ma rùng rợn 3D",
+          "situation": "SHOCK_PLOT_TWIST",
+          "intensity": 2,
+          "has_sfx": false
+        },
+        {
+          "meme": "Liếc mắt xéo nghi ngờ Side Eye",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Shaq kinh ngạc mắt sáng rực (Shaquille O'Neal)",
+          "situation": "HYSTERICAL_LAUGH",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Cười ra nước mắt 3D",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 0
+    },
+    {
+      "timestamp": "2026-11-20 16:44:10",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "Dấu hỏi chấm 3D đỏ",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính lúp soi xét 3D",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mọt sách kính cận 3D (Theo nghiên cứu)",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Leonardo DiCaprio cười nham hiểm ly rượu",
+          "situation": "DEBATE_ROAST",
+          "intensity": 3,
+          "has_sfx": false
+        },
+        {
+          "meme": "Pikachu há hốc mồm kinh ngạc",
+          "situation": "SHOCK_PLOT_TWIST",
+          "intensity": 2,
+          "has_sfx": true
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "SERIOUS_EMPATHY",
+          "intensity": 0,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo khóc giơ like an ủi",
+          "situation": "SERIOUS_EMPATHY",
+          "intensity": 0,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "CHAD_FLEX",
+          "intensity": 2,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt ôm mặt hét sốc 3D",
+          "situation": "SHOCK_PLOT_TWIST",
+          "intensity": 2,
+          "has_sfx": false
+        },
+        {
+          "meme": "Con ma rùng rợn 3D",
+          "situation": "SHOCK_PLOT_TWIST",
+          "intensity": 2,
+          "has_sfx": false
+        },
+        {
+          "meme": "Liếc mắt xéo nghi ngờ Side Eye",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Shaq kinh ngạc mắt sáng rực (Shaquille O'Neal)",
+          "situation": "HYSTERICAL_LAUGH",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Cười ra nước mắt 3D",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 0
+    },
+    {
+      "timestamp": "2026-11-21 17:25:45",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "Dấu hỏi chấm 3D đỏ",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Liếc mắt xéo nghi ngờ Side Eye",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Cười ra nước mắt 3D",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt Trollface kinh điển",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mr. Bean nháy mắt ranh mãnh",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính lúp soi xét 3D",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "The Rock nhướng mày nghi ngờ (The Rock Eyebrow)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Hasbulla cười khẩy thách thức",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Among Us SUS mờ ám",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Pepe ôm bụng cười",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt nhướng mày The Rock 3D",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo cười nhe răng mỉa mai",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 42
+    },
+    {
+      "timestamp": "2026-11-21 17:28:53",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "Dấu hỏi chấm 3D đỏ",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Liếc mắt xéo nghi ngờ Side Eye",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Cười ra nước mắt 3D",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt Trollface kinh điển",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mr. Bean nháy mắt ranh mãnh",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính lúp soi xét 3D",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "The Rock nhướng mày nghi ngờ (The Rock Eyebrow)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Hasbulla cười khẩy thách thức",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Among Us SUS mờ ám",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Pepe ôm bụng cười",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt nhướng mày The Rock 3D",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo cười nhe răng mỉa mai",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 0
+    },
+    {
+      "timestamp": "2026-11-21 17:39:22",
+      "event_count": 4,
+      "memes_deployed": [
+        {
+          "meme": "Dấu hỏi chấm 3D đỏ",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính lúp soi xét 3D",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt đăm chiêu suy nghĩ 3D",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ngón tay suỵt giữ bí mật 3D",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 5
+    },
+    {
+      "timestamp": "2026-11-21 17:40:43",
+      "event_count": 4,
+      "memes_deployed": [
+        {
+          "meme": "Dấu hỏi chấm 3D đỏ",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính lúp soi xét 3D",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt đăm chiêu suy nghĩ 3D",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Liếc mắt xéo nghi ngờ Side Eye",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 5
+    },
+    {
+      "timestamp": "2026-11-21 17:52:20",
+      "event_count": 5,
+      "memes_deployed": [
+        {
+          "meme": "SpongeBob ngơ ngác hoang mang",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Norman Osborn: Tôi cũng là một nhà khoa học",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Não phát sáng siêu cấp (Expanding Brain)",
+          "situation": "FACT_SCIENCE",
+          "intensity": 2,
+          "has_sfx": true
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Megamind ngó nghiêng (No Bitches?)",
+          "situation": "FACT_SCIENCE",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 13
+    },
+    {
+      "timestamp": "2026-11-21 22:20:33",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "SpongeBob ngơ ngác hoang mang",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Thỏa thuận thế kỷ: Trade Offer",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt Trollface huyền thoại HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mr. Bean nháy mắt ranh mãnh HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "The Rock nhướng mày nghi ngờ HD",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Spider-Man chỉ tay vào nhau (Pointing Meme)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Fry nheo mắt nghi ngờ (Not Sure If)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Pepe chống cằm đăm chiêu",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Chàng trai ngoái nhìn cô gái khác (Distracted Boyfriend)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Kermit và giọng nói tà ác (Evil Kermit)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Megamind ngó nghiêng (No Bitches?)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 3
+    },
+    {
+      "timestamp": "2026-11-21 22:33:56",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "SpongeBob ngơ ngác hoang mang",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Thỏa thuận thế kỷ: Trade Offer",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt Trollface huyền thoại HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mr. Bean nháy mắt ranh mãnh HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "The Rock nhướng mày nghi ngờ HD",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Spider-Man chỉ tay vào nhau (Pointing Meme)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Fry nheo mắt nghi ngờ (Not Sure If)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Pepe chống cằm đăm chiêu",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Chàng trai ngoái nhìn cô gái khác (Distracted Boyfriend)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Kermit và giọng nói tà ác (Evil Kermit)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Megamind ngó nghiêng (No Bitches?)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 2
+    },
+    {
+      "timestamp": "2026-11-21 22:46:19",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "SpongeBob ngơ ngác hoang mang",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Thỏa thuận thế kỷ: Trade Offer",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt Trollface huyền thoại HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mr. Bean nháy mắt ranh mãnh HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "The Rock nhướng mày nghi ngờ HD",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Spider-Man chỉ tay vào nhau (Pointing Meme)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Fry nheo mắt nghi ngờ (Not Sure If)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Pepe chống cằm đăm chiêu",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Chàng trai ngoái nhìn cô gái khác (Distracted Boyfriend)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Kermit và giọng nói tà ác (Evil Kermit)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Megamind ngó nghiêng (No Bitches?)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 0
+    },
+    {
+      "timestamp": "2026-11-21 22:54:40",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "SpongeBob ngơ ngác hoang mang",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Thỏa thuận thế kỷ: Trade Offer",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt Trollface huyền thoại HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mr. Bean nháy mắt ranh mãnh HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "The Rock nhướng mày nghi ngờ HD",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Spider-Man chỉ tay vào nhau (Pointing Meme)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Fry nheo mắt nghi ngờ (Not Sure If)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Pepe chống cằm đăm chiêu",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Chàng trai ngoái nhìn cô gái khác (Distracted Boyfriend)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Kermit và giọng nói tà ác (Evil Kermit)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Megamind ngó nghiêng (No Bitches?)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 0
+    },
+    {
+      "timestamp": "2026-11-21 23:24:31",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "SpongeBob ngơ ngác hoang mang",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Thỏa thuận thế kỷ: Trade Offer",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt Trollface huyền thoại HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mr. Bean nháy mắt ranh mãnh HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "The Rock nhướng mày nghi ngờ HD",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Spider-Man chỉ tay vào nhau (Pointing Meme)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Fry nheo mắt nghi ngờ (Not Sure If)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Pepe chống cằm đăm chiêu",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Chàng trai ngoái nhìn cô gái khác (Distracted Boyfriend)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Kermit và giọng nói tà ác (Evil Kermit)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Megamind ngó nghiêng (No Bitches?)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 0
+    },
+    {
+      "timestamp": "2026-11-21 23:48:11",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "SpongeBob ngơ ngác hoang mang",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Thỏa thuận thế kỷ: Trade Offer",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt Trollface huyền thoại HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mr. Bean nháy mắt ranh mãnh HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "The Rock nhướng mày nghi ngờ HD",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Spider-Man chỉ tay vào nhau (Pointing Meme)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Fry nheo mắt nghi ngờ (Not Sure If)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Pepe chống cằm đăm chiêu",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Chàng trai ngoái nhìn cô gái khác (Distracted Boyfriend)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Kermit và giọng nói tà ác (Evil Kermit)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Megamind ngó nghiêng (No Bitches?)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 0
+    },
+    {
+      "timestamp": "2026-11-22 00:04:38",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "SpongeBob ngơ ngác hoang mang",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Thỏa thuận thế kỷ: Trade Offer",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt Trollface huyền thoại HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mr. Bean nháy mắt ranh mãnh HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "The Rock nhướng mày nghi ngờ HD",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Spider-Man chỉ tay vào nhau (Pointing Meme)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Fry nheo mắt nghi ngờ (Not Sure If)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Pepe chống cằm đăm chiêu",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Chàng trai ngoái nhìn cô gái khác (Distracted Boyfriend)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Kermit và giọng nói tà ác (Evil Kermit)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Megamind ngó nghiêng (No Bitches?)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 0
+    },
+    {
+      "timestamp": "2026-11-22 00:24:37",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "SpongeBob ngơ ngác hoang mang",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Thỏa thuận thế kỷ: Trade Offer",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt Trollface huyền thoại HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mr. Bean nháy mắt ranh mãnh HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "The Rock nhướng mày nghi ngờ HD",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Spider-Man chỉ tay vào nhau (Pointing Meme)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Fry nheo mắt nghi ngờ (Not Sure If)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Pepe chống cằm đăm chiêu",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Chàng trai ngoái nhìn cô gái khác (Distracted Boyfriend)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Kermit và giọng nói tà ác (Evil Kermit)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Megamind ngó nghiêng (No Bitches?)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 0
+    },
+    {
+      "timestamp": "2026-11-22 00:25:37",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "SpongeBob ngơ ngác hoang mang",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Thỏa thuận thế kỷ: Trade Offer",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt Trollface huyền thoại HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mr. Bean nháy mắt ranh mãnh HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "The Rock nhướng mày nghi ngờ HD",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Spider-Man chỉ tay vào nhau (Pointing Meme)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Fry nheo mắt nghi ngờ (Not Sure If)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Pepe chống cằm đăm chiêu",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Chàng trai ngoái nhìn cô gái khác (Distracted Boyfriend)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Kermit và giọng nói tà ác (Evil Kermit)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Megamind ngó nghiêng (No Bitches?)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 0
+    },
+    {
+      "timestamp": "2026-11-22 00:32:35",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "SpongeBob ngơ ngác hoang mang",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Thỏa thuận thế kỷ: Trade Offer",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt Trollface huyền thoại HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mr. Bean nháy mắt ranh mãnh HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "The Rock nhướng mày nghi ngờ HD",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Spider-Man chỉ tay vào nhau (Pointing Meme)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Fry nheo mắt nghi ngờ (Not Sure If)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Pepe chống cằm đăm chiêu",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Chàng trai ngoái nhìn cô gái khác (Distracted Boyfriend)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Kermit và giọng nói tà ác (Evil Kermit)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Megamind ngó nghiêng (No Bitches?)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 0
+    },
+    {
+      "timestamp": "2026-11-23 15:32:56",
+      "event_count": 10,
+      "memes_deployed": [
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Thỏa thuận thế kỷ: Trade Offer",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "SpongeBob ngơ ngác hoang mang",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt Trollface huyền thoại HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "The Rock nhướng mày nghi ngờ HD",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mr. Bean nháy mắt ranh mãnh HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Spider-Man chỉ tay vào nhau (Pointing Meme)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Fry nheo mắt nghi ngờ (Not Sure If)",
+          "situation": "TOPIC_INQUIRY",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 44
+    },
+    {
+      "timestamp": "2026-11-24 16:18:51",
+      "event_count": 14,
+      "memes_deployed": [
+        {
+          "meme": "Mèo ngơ ngác Huh Cat",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Thỏa thuận thế kỷ: Trade Offer",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mặt Trollface huyền thoại HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Kính râm Thug Life bất cần",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "SpongeBob ngơ ngác hoang mang",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mr. Bean nháy mắt ranh mãnh HD",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Spider-Man chỉ tay vào nhau (Pointing Meme)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Chàng trai ngoái nhìn cô gái khác (Distracted Boyfriend)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Kermit và giọng nói tà ác (Evil Kermit)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Megamind ngó nghiêng (No Bitches?)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Fry nheo mắt nghi ngờ (Not Sure If)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Mèo gật gù phiêu nhạc CatJam",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        },
+        {
+          "meme": "Ếch Peepo đỏ mặt ngượng ngùng e thẹn (Peepo Shy 👉👈)",
+          "situation": "DEBATE_ROAST",
+          "intensity": 1,
+          "has_sfx": false
+        }
+      ],
+      "new_terms_learned": 37
+    }
+  ],
+  "visual_sizing_policy": {
+    "width": 800,
+    "max_height": 550,
+    "alignment_x": "center",
+    "x": 140,
+    "scaling_filter": "lanczos",
+    "rule": "Kích thước meme bé lại khoảng 800px, đảm bảo khi hiện ra tuyệt đối không được che các ảnh đã cắt, luôn nằm dưới đáy thẻ bài."
+  },
+  "visual_rules": {
+    "width": 800,
+    "max_height": 550,
+    "x": 140,
+    "y_rule": "Luôn luôn nằm dưới mép dưới thẻ bài (y = card_bottom_y + 15), không bao giờ đè lên ảnh đã cắt, căn giữa ngang x = (1080 - w) // 2.",
+    "dense_pacing_rule": "Trong video sau mỗi comment hay reply đều có meme phù hợp tương ứng, kích thước chuẩn khoảng 800px, tuyệt đối không che thẻ bài đã cắt, không lặp lại meme trong cùng một video (Zero Repetition).",
+    "zero_repetition": true,
+    "no_card_overlap": true
+  },
+  "character_legends": {
+    "MrBean": "Nháy mắt ranh mãnh, troll khôn lỏi, chiêu trò mẹo vặt",
+    "LeoLaugh": "DiCaprio cười nham hiểm đắc thắng với ly rượu Django Unchained",
+    "TheRock": "Nhướng 1 bên lông mày hoài nghi, bắt thóp nói dối",
+    "SnoopDogg": "Chill lắc lư bất biến, ung dung tự tại đỉnh cao",
+    "SteveHarvey": "Há hốc mồm sốc đứng hình trước câu trả lời bá đạo",
+    "WalterWhite": "Ngã quỵ suy sụp trong sa mạc, bất lực toang toàn tập",
+    "PatrickBateman": "Chu môi gật đầu phong thái Sigma Male out trình",
+    "Shaq": "Trợn mắt há mồm phấn khích kinh ngạc",
+    "Drake": "Chỉ tay Hotline Bling tán thành chuẩn chỉ",
+    "Hasbulla": "Chiến thần tí hon cười khẩy thách thức đấm nhau",
+    "IShowSpeed": "Trợn mắt gào thét cuồng nộ cay cú",
+    "Wojak": "Ánh mắt vô hồn khóc thầm Doomer trầm cảm"
+  },
+  "total_memes_registered": 65,
+  "speech_pacing_rules": {
+    "principle": "Text càng dài thì đọc nhanh hơn chứ đừng lâu quá. Short texts are delivered clearly with natural punch, while long multi-clause explanations accelerate progressively up to 2.0x so videos never drag out or lose viewer retention on TikTok/Reels/Shorts.",
+    "base_rate_default": "+50% (1.5x)",
+    "adaptive_tiers": [
+      {
+        "tier": "SHORT",
+        "word_range": "1 - 12 từ",
+        "speed_factor_formula": "base_rate (1.50x)",
+        "purpose": "Câu mở đầu, punchline, thắc mắc ngắn: Đọc rõ ràng, dứt khoát, từng chữ tròn vành rõ chữ."
+      },
+      {
+        "tier": "MEDIUM",
+        "word_range": "13 - 25 từ",
+        "speed_factor_formula": "base_rate * 1.08 (1.62x)",
+        "purpose": "Bình luận vừa phải: Tăng nhẹ nhịp điệu (+8%) để duy trì đà nói chuyện mượt mà."
+      },
+      {
+        "tier": "LONG",
+        "word_range": "26 - 45 từ",
+        "speed_factor_formula": "base_rate * 1.16 (1.74x)",
+        "purpose": "Bình luận dài, giải thích: Đẩy tốc độ nhanh hơn (+16%) để không bị rề rà, tăng sự kịch tính."
+      },
+      {
+        "tier": "VERY_LONG",
+        "word_range": "46 - 70 từ",
+        "speed_factor_formula": "base_rate * 1.25 (1.88x)",
+        "purpose": "Đoạn phân tích dài: Đọc nhanh dồn dập (+25%), giữ chân người xem tập trung cao độ."
+      },
+      {
+        "tier": "EXTREME",
+        "word_range": "> 70 từ",
+        "speed_factor_formula": "base_rate * 1.33 (capped at 2.00x)",
+        "purpose": "Đoạn văn cực dài: Bật chế độ siêu tốc 2.0x, gói gọn ý tứ nhanh gọn, tiết kiệm thời lượng video tối đa."
+      }
+    ],
+    "technical_enforcement": "Edge-TTS sinh âm thanh gốc ổn định rate +0% / +5% để Azure không ngắt kết nối (tránh NoAudioReceived), sau đó FFmpeg filter atempo tăng tốc độ chính xác tuyệt đối mà giữ nguyên cao độ giọng nói (pitch preservation)."
+  },
+  "trained_classes": [
+    "HELPLESS_FACEPALM_CRINGE",
+    "CHAOS_DISASTER",
+    "ROAST_SARCASM_ATTACK",
+    "CONFUSION_WTF_INQUIRY",
+    "EXPOSURE_BEHIND_MASK",
+    "SHY_BLUSHING_EMBARRASSED",
+    "BIG_BRAIN_LOGIC",
+    "CHAD_RESPECT_FLEX",
+    "HYSTERICAL_LAUGH",
+    "SHOCK_PLOT_TWIST",
+    "WHOLESOME"
+  ],
+  "memes": {
+    "meme_disaster_girl": {
+      "name": "Disaster Girl cười nham hiểm trước đám cháy (Disaster Girl)",
+      "keywords": [
+        "cháy nhà",
+        "tan hoang",
+        "nham hiểm",
+        "hả hê",
+        "toang",
+        "kẻ thủ ác",
+        "đốt nhà",
+        "ác mộng",
+        "phá hoại",
+        "nghịch dại"
+      ],
+      "emotional_polarity": "chaotic",
+      "intensity": 5,
+      "category": "chaos_disaster",
+      "preferred_situation": "CHAOS_DISASTER",
+      "cooldown_s": 25.0
+    },
+    "meme_monkey_puppet_look_away": {
+      "name": "Con rối khỉ liếc ngang lảng tránh bối rối (Monkey Puppet Awkward)",
+      "keywords": [
+        "lảng tránh",
+        "liếc mắt",
+        "bối rối",
+        "không dám nhìn",
+        "cạn lời",
+        "vô can",
+        "trúng tim đen",
+        "ngượng",
+        "xấu hổ",
+        "né"
+      ],
+      "emotional_polarity": "awkward",
+      "intensity": 4,
+      "category": "speechless_facepalm",
+      "preferred_situation": "HELPLESS_FACEPALM_CRINGE",
+      "cooldown_s": 25.0
+    },
+    "meme_laughing_leo_django": {
+      "name": "Leonardo DiCaprio cười tít mắt chế giễu (Laughing Leo)",
+      "keywords": [
+        "cười chế giễu",
+        "cười tít mắt",
+        "đắc chí",
+        "hề hước",
+        "cười bò",
+        "troll",
+        "mỉa mai",
+        "khoái chí",
+        "cười ỉa"
+      ],
+      "emotional_polarity": "amused",
+      "intensity": 5,
+      "category": "funny_troll_laugh",
+      "preferred_situation": "HYSTERICAL_LAUGH",
+      "cooldown_s": 25.0
+    },
+    "meme_leo_gatsby_cheers": {
+      "name": "Leonardo DiCaprio Gatsby nâng ly chúc mừng (Gatsby Cheers)",
+      "keywords": [
+        "nâng ly",
+        "chúc mừng",
+        "đẳng cấp",
+        "quý tộc",
+        "bản lĩnh",
+        "uy tín",
+        "nể phục",
+        "respect",
+        "đỉnh cao",
+        "chuẩn men"
+      ],
+      "emotional_polarity": "positive",
+      "intensity": 5,
+      "category": "cool_gigachad",
+      "preferred_situation": "CHAD_RESPECT_FLEX",
+      "cooldown_s": 25.0
+    },
+    "meme_spiderman_pointing": {
+      "name": "Hai Người Nhện chỉ tay đổ lỗi nhau (Spider-Man Pointing)",
+      "keywords": [
+        "chỉ tay",
+        "đổ lỗi",
+        "giống nhau",
+        "người nhện",
+        "bắt chước",
+        "ai mới là",
+        "hỏi chấm",
+        "đùn đẩy",
+        "bóc mẽ"
+      ],
+      "emotional_polarity": "confused",
+      "intensity": 4,
+      "category": "question_confusion",
+      "preferred_situation": "CONFUSION_WTF_INQUIRY",
+      "cooldown_s": 25.0
+    },
+    "meme_squidward_window": {
+      "name": "Squidward nhìn qua cửa sổ trầm cảm cô đơn (Squidward Window)",
+      "keywords": [
+        "cô đơn",
+        "trầm cảm",
+        "bất lực",
+        "nhìn ra ngoài",
+        "tủi thân",
+        "đứng nhìn",
+        "thất vọng",
+        "bế tắc",
+        "cạn lời"
+      ],
+      "emotional_polarity": "sad",
+      "intensity": 4,
+      "category": "speechless_facepalm",
+      "preferred_situation": "HELPLESS_FACEPALM_CRINGE",
+      "cooldown_s": 25.0
+    },
+    "meme_sad_pablo_escobar": {
+      "name": "Pablo Escobar đứng đợi trầm cảm một mình (Sad Pablo Escobar)",
+      "keywords": [
+        "đợi chờ",
+        "trầm cảm",
+        "mất hết",
+        "chán nản",
+        "thẫn thờ",
+        "bơ vơ",
+        "ngồi một mình",
+        "buồn rầu",
+        "hết cứu"
+      ],
+      "emotional_polarity": "sad",
+      "intensity": 4,
+      "category": "speechless_facepalm",
+      "preferred_situation": "HELPLESS_FACEPALM_CRINGE",
+      "cooldown_s": 25.0
+    },
+    "meme_batman_slapping_robin": {
+      "name": "Batman vung tay tát Robin bắt im lặng (Batman Slap)",
+      "keywords": [
+        "tát",
+        "bắt im",
+        "bớt nói xàm",
+        "bốp",
+        "chặn họng",
+        "tỉnh lại đi",
+        "bớt đi",
+        "bẻ gãy lập luận",
+        "dằn mặt"
+      ],
+      "emotional_polarity": "aggressive",
+      "intensity": 5,
+      "category": "roast_sarcasm",
+      "preferred_situation": "ROAST_SARCASM_ATTACK",
+      "cooldown_s": 25.0
+    },
+    "meme_clown_applying_makeup": {
+      "name": "Chú hề tự bôi phấn hề vào mặt (Clown Makeup)",
+      "keywords": [
+        "làm trò hề",
+        "chú hề",
+        "bôi phấn",
+        "tự biến thành trò cười",
+        "ảo tưởng",
+        "ngây thơ",
+        "bị lừa",
+        "ngáo ngơ"
+      ],
+      "emotional_polarity": "sarcastic",
+      "intensity": 4,
+      "category": "roast_sarcasm",
+      "preferred_situation": "EXPOSURE_BEHIND_MASK",
+      "cooldown_s": 25.0
+    },
+    "meme_scooby_doo_mask_reveal": {
+      "name": "Lột mặt nạ bóc phốt kẻ chủ mưu (Scooby Doo Reveal)",
+      "keywords": [
+        "lột mặt nạ",
+        "bóc phốt",
+        "hóa ra là",
+        "lộ mặt thật",
+        "bắt quả tang",
+        "trúng tim đen",
+        "thủ phạm thật sự"
+      ],
+      "emotional_polarity": "sarcastic",
+      "intensity": 5,
+      "category": "roast_sarcasm",
+      "preferred_situation": "EXPOSURE_BEHIND_MASK",
+      "cooldown_s": 25.0
+    },
+    "meme_panik_kalm_panik": {
+      "name": "Hoảng loạn - Bình tĩnh - Hoảng loạn tột cùng (Panik Kalm Panik)",
+      "keywords": [
+        "hoảng loạn",
+        "panik",
+        "bình tĩnh",
+        "toang thật rồi",
+        "quay xe",
+        "đột ngột",
+        "ác mộng",
+        "chạy ngay đi"
+      ],
+      "emotional_polarity": "chaotic",
+      "intensity": 5,
+      "category": "chaos_disaster",
+      "preferred_situation": "CHAOS_DISASTER",
+      "cooldown_s": 25.0
+    },
+    "meme_gus_fring_not_same": {
+      "name": "Gus Fring chỉnh cà vạt Chúng Ta Không Giống Nhau (We Are Not The Same)",
+      "keywords": [
+        "khác đẳng cấp",
+        "không giống nhau",
+        "out trình",
+        "chỉnh cà vạt",
+        "ngầu",
+        "bản lĩnh",
+        "thượng đẳng",
+        "chuyên nghiệp"
+      ],
+      "emotional_polarity": "positive",
+      "intensity": 5,
+      "category": "cool_gigachad",
+      "preferred_situation": "CHAD_RESPECT_FLEX",
+      "cooldown_s": 25.0
+    },
+    "meme_tuxedo_winnie_pooh": {
+      "name": "Gấu Pooh mặc vest quý tộc sang chảnh (Tuxedo Pooh)",
+      "keywords": [
+        "quý tộc",
+        "sang chảnh",
+        "thượng lưu",
+        "tinh tế",
+        "có học thức",
+        "đẳng cấp",
+        "mặc vest",
+        "tri thức"
+      ],
+      "emotional_polarity": "positive",
+      "intensity": 4,
+      "category": "cool_gigachad",
+      "preferred_situation": "CHAD_RESPECT_FLEX",
+      "cooldown_s": 25.0
+    },
+    "meme_charlie_conspiracy": {
+      "name": "Charlie thuyết âm mưu vẽ sơ đồ điên loạn (Charlie Conspiracy)",
+      "keywords": [
+        "thuyết âm mưu",
+        "sơ đồ",
+        "điên rồ",
+        "kết nối manh mối",
+        "điều tra",
+        "vạch trần",
+        "suy đoán",
+        "vắt óc"
+      ],
+      "emotional_polarity": "curious",
+      "intensity": 4,
+      "category": "fact_science",
+      "preferred_situation": "BIG_BRAIN_LOGIC",
+      "cooldown_s": 25.0
+    },
+    "meme_skeptical_third_world_kid": {
+      "name": "Cậu bé hoài nghi nhíu mày khó hiểu (Skeptical Kid)",
+      "keywords": [
+        "hoài nghi",
+        "nghi ngờ",
+        "thật vậy hả",
+        "nhíu mày",
+        "hỏi chấm",
+        "có chuyện đó sao",
+        "chém gió",
+        "tin sao được"
+      ],
+      "emotional_polarity": "confused",
+      "intensity": 4,
+      "category": "question_confusion",
+      "preferred_situation": "CONFUSION_WTF_INQUIRY",
+      "cooldown_s": 25.0
+    },
+    "meme_something_of_a_scientist": {
+      "name": "Tôi cũng là một nhà khoa học đấy (Scientist Myself)",
+      "keywords": [
+        "nhà khoa học",
+        "nghiên cứu",
+        "thông thái",
+        "mẹo vặt",
+        "chuyên gia",
+        "tự xưng",
+        "tính toán",
+        "kinh nghiệm"
+      ],
+      "emotional_polarity": "positive",
+      "intensity": 4,
+      "category": "fact_science",
+      "preferred_situation": "BIG_BRAIN_LOGIC",
+      "cooldown_s": 25.0
+    },
+    "meme_anime_girl_hiding_terminator": {
+      "name": "Bé gái trốn dưới gầm bàn né Kẻ Hủy Diệt (Anime Girl Hiding)",
+      "keywords": [
+        "trốn",
+        "dưới gầm bàn",
+        "sợ hãi",
+        "run rẩy",
+        "kẻ hủy diệt",
+        "bị săn lùng",
+        "tai họa ập đến",
+        "không dám thở"
+      ],
+      "emotional_polarity": "fearful",
+      "intensity": 5,
+      "category": "chaos_disaster",
+      "preferred_situation": "SHY_BLUSHING_EMBARRASSED",
+      "cooldown_s": 25.0
+    },
+    "meme_train_hitting_school_bus": {
+      "name": "Đoàn tàu húc văng xe buýt Thực tế phũ phàng (Train Hitting Bus)",
+      "keywords": [
+        "thực tế phũ phàng",
+        "đâm sầm",
+        "toang",
+        "phá nát",
+        "vỡ mộng",
+        "không kịp trở tay",
+        "hủy diệt",
+        "tai nạn"
+      ],
+      "emotional_polarity": "chaotic",
+      "intensity": 5,
+      "category": "chaos_disaster",
+      "preferred_situation": "CHAOS_DISASTER",
+      "cooldown_s": 25.0
+    },
+    "meme_mother_ignoring_kid_drowning": {
+      "name": "Mẹ cưng chiều một đứa bỏ mặc đứa kia chìm nghỉm (Kid Drowning Pool)",
+      "keywords": [
+        "thiên vị",
+        "bỏ mặc",
+        "chìm nghỉm",
+        "phân biệt đối xử",
+        "ngó lơ",
+        "bất lực",
+        "chết đuối",
+        "ngán ngẩm"
+      ],
+      "emotional_polarity": "sad",
+      "intensity": 4,
+      "category": "speechless_facepalm",
+      "preferred_situation": "HELPLESS_FACEPALM_CRINGE",
+      "cooldown_s": 25.0
+    },
+    "meme_inhaling_seagull": {
+      "name": "Chim hải âu ngửa cổ hít hơi gào toáng (Inhaling Seagull)",
+      "keywords": [
+        "gào thét",
+        "hét to",
+        "hít một hơi",
+        "bùng nổ",
+        "nói thẳng",
+        "quát",
+        "cười toáng",
+        "bực mình quát"
+      ],
+      "emotional_polarity": "energetic",
+      "intensity": 5,
+      "category": "funny_troll_laugh",
+      "preferred_situation": "HYSTERICAL_LAUGH",
+      "cooldown_s": 25.0
+    },
+    "meme_evil_kermit_hoodie": {
+      "name": "Kermit áo trùm đen xúi giục làm liều (Evil Kermit)",
+      "keywords": [
+        "xúi giục",
+        "làm liều",
+        "ác quỷ",
+        "nội tâm",
+        "cám dỗ",
+        "chơi tới luôn",
+        "nghịch dại",
+        "phá tiếp đi"
+      ],
+      "emotional_polarity": "dark",
+      "intensity": 4,
+      "category": "roast_sarcasm",
+      "preferred_situation": "ROAST_SARCASM_ATTACK",
+      "cooldown_s": 25.0
+    },
+    "meme_bike_fall": {
+      "name": "Tự chọc gậy bánh xe rồi ngã lăn ăn vạ (Bike Fall)",
+      "keywords": [
+        "tự làm tự chịu",
+        "chọc gậy bánh xe",
+        "ăn vạ",
+        "đổ lỗi",
+        "tự hại mình",
+        "ngu ngốc"
+      ],
+      "emotional_polarity": "sarcastic",
+      "intensity": 5,
+      "category": "speechless_facepalm",
+      "preferred_situation": "HELPLESS_FACEPALM_CRINGE",
+      "cooldown_s": 25.0
+    },
+    "meme_where_trophy": {
+      "name": "Đây là nơi tôi để cúp... nếu tôi có! (Where Trophy)",
+      "keywords": [
+        "không có gì",
+        "trắng tay",
+        "nếu tôi có",
+        "cay đắng",
+        "tủi thân",
+        "ảo tưởng"
+      ],
+      "emotional_polarity": "sad",
+      "intensity": 4,
+      "category": "speechless_facepalm",
+      "preferred_situation": "HELPLESS_FACEPALM_CRINGE",
+      "cooldown_s": 25.0
+    },
+    "meme_megamind_no_bitches": {
+      "name": "Megamind dí sát mặt: Không có ai yêu à? (No Bitches?)",
+      "keywords": [
+        "cà khịa",
+        "chế giễu",
+        "độc thân",
+        "thất bại",
+        "dằn mặt",
+        "mỉa mai"
+      ],
+      "emotional_polarity": "sarcastic",
+      "intensity": 5,
+      "category": "roast_sarcasm",
+      "preferred_situation": "ROAST_SARCASM_ATTACK",
+      "cooldown_s": 25.0
+    },
+    "meme_you_guys_getting_paid": {
+      "name": "Will Poulter: Mấy người còn được trả tiền cơ á? (Getting Paid)",
+      "keywords": [
+        "được trả tiền",
+        "làm không công",
+        "thiệt thòi",
+        "ngơ ngác",
+        "sốc",
+        "bị lừa"
+      ],
+      "emotional_polarity": "shocked",
+      "intensity": 4,
+      "category": "question_confusion",
+      "preferred_situation": "CONFUSION_WTF_INQUIRY",
+      "cooldown_s": 25.0
+    },
+    "meme_is_this_a_pigeon": {
+      "name": "Liệu đây có phải là con bồ câu? (Is This A Pigeon)",
+      "keywords": [
+        "nhìn nhầm",
+        "ngáo ngơ",
+        "nhận vơ",
+        "ngây ngô",
+        "hỏi chấm",
+        "lú lẫn"
+      ],
+      "emotional_polarity": "confused",
+      "intensity": 3,
+      "category": "question_confusion",
+      "preferred_situation": "CONFUSION_WTF_INQUIRY",
+      "cooldown_s": 25.0
+    },
+    "meme_bell_curve_iq": {
+      "name": "Biểu đồ hình chuông: Kẻ ngốc và thiên tài đồng quan điểm (Bell Curve)",
+      "keywords": [
+        "biểu đồ",
+        "thiên tài",
+        "kẻ ngốc",
+        "chân lý",
+        "suy ngẫm",
+        "triết lý"
+      ],
+      "emotional_polarity": "positive",
+      "intensity": 4,
+      "category": "fact_science",
+      "preferred_situation": "BIG_BRAIN_LOGIC",
+      "cooldown_s": 25.0
+    },
+    "meme_ancient_aliens": {
+      "name": "Giorgio Tsoukalos: Người ngoài hành tinh (Ancient Aliens)",
+      "keywords": [
+        "người ngoài hành tinh",
+        "khó hiểu",
+        "bí ẩn",
+        "ảo ma",
+        "vô lý",
+        "giải thích kiểu gì"
+      ],
+      "emotional_polarity": "confused",
+      "intensity": 4,
+      "category": "question_confusion",
+      "preferred_situation": "CONFUSION_WTF_INQUIRY",
+      "cooldown_s": 25.0
+    },
+    "meme_pawn_stars_best_can_do": {
+      "name": "Rick Harrison: Kịch sàn tôi chỉ trả được 5 đô (Best I Can Do)",
+      "keywords": [
+        "trả giá",
+        "ép giá",
+        "không đáng một xu",
+        "thấp tè",
+        "mặc cả",
+        "chê"
+      ],
+      "emotional_polarity": "sarcastic",
+      "intensity": 4,
+      "category": "roast_sarcasm",
+      "preferred_situation": "ROAST_SARCASM_ATTACK",
+      "cooldown_s": 25.0
+    },
+    "meme_one_does_not_simply": {
+      "name": "Boromir: Không đơn giản như vậy đâu (One Does Not Simply)",
+      "keywords": [
+        "không đơn giản",
+        "dễ ăn quá",
+        "nghĩ mà xem",
+        "làm gì có chuyện",
+        "chặn họng",
+        "cảnh báo"
+      ],
+      "emotional_polarity": "serious",
+      "intensity": 4,
+      "category": "roast_sarcasm",
+      "preferred_situation": "ROAST_SARCASM_ATTACK",
+      "cooldown_s": 25.0
+    },
+    "meme_oprah_you_get_a": {
+      "name": "Oprah Winfrey: Ai cũng có phần quà! (You Get A)",
+      "keywords": [
+        "phát quà",
+        "ai cũng có phần",
+        "cho hết",
+        "hào sảng",
+        "tung hô",
+        "phát tán"
+      ],
+      "emotional_polarity": "positive",
+      "intensity": 4,
+      "category": "funny_troll_laugh",
+      "preferred_situation": "HYSTERICAL_LAUGH",
+      "cooldown_s": 25.0
+    },
+    "meme_boardroom_meeting_window": {
+      "name": "Họp công ty ném nhân viên qua cửa sổ (Boardroom Meeting)",
+      "keywords": [
+        "ý kiến đúng bị phạt",
+        "ném qua cửa sổ",
+        "họp công ty",
+        "thực tế phũ phàng",
+        "bị đuổi"
+      ],
+      "emotional_polarity": "sarcastic",
+      "intensity": 5,
+      "category": "roast_sarcasm",
+      "preferred_situation": "ROAST_SARCASM_ATTACK",
+      "cooldown_s": 25.0
+    },
+    "meme_spider_man_triple": {
+      "name": "Ba Người Nhện chỉ tay đổ lỗi nhau (Triple Spider-Man)",
+      "keywords": [
+        "đổ lỗi",
+        "ba người",
+        "chỉ tay",
+        "hỗn loạn",
+        "đùn đẩy",
+        "trách nhiệm"
+      ],
+      "emotional_polarity": "confused",
+      "intensity": 4,
+      "category": "question_confusion",
+      "preferred_situation": "CONFUSION_WTF_INQUIRY",
+      "cooldown_s": 25.0
+    },
+    "meme_three_headed_dragon": {
+      "name": "Rồng ba đầu: Hai đầu ngầu một đầu ngáo ngơ (Three-Headed Dragon)",
+      "keywords": [
+        "ngáo ngơ",
+        "lạc quẻ",
+        "phá đội hình",
+        "tấu hài",
+        "khập khiễng",
+        "hai giỏi một ngốc"
+      ],
+      "emotional_polarity": "amused",
+      "intensity": 4,
+      "category": "funny_troll_laugh",
+      "preferred_situation": "HYSTERICAL_LAUGH",
+      "cooldown_s": 25.0
+    },
+    "meme_thinking_other_women": {
+      "name": "Cặp đôi trên giường: Chắc anh ấy đang nghĩ đứa khác (Thinking About)",
+      "keywords": [
+        "suy nghĩ vớ vẩn",
+        "nghi ngờ",
+        "nghĩ gì vậy",
+        "cặp đôi",
+        "suy diễn",
+        "hoài nghi"
+      ],
+      "emotional_polarity": "confused",
+      "intensity": 3,
+      "category": "question_confusion",
+      "preferred_situation": "CONFUSION_WTF_INQUIRY",
+      "cooldown_s": 25.0
+    },
+    "meme_friendship_ended_mudasir": {
+      "name": "Tuyên bố chấm dứt tình bạn bè (Friendship Ended)",
+      "keywords": [
+        "chấm dứt tình bạn",
+        "nghỉ chơi",
+        "bạn mới",
+        "tẩy chay",
+        "tấu hài"
+      ],
+      "emotional_polarity": "sarcastic",
+      "intensity": 4,
+      "category": "funny_troll_laugh",
+      "preferred_situation": "HYSTERICAL_LAUGH",
+      "cooldown_s": 25.0
+    },
+    "meme_flex_tape_slap": {
+      "name": "Phil Swift dán băng dính Flex Tape vá bình nước (Flex Tape)",
+      "keywords": [
+        "vá tạm",
+        "chữa cháy",
+        "giải pháp tạm thời",
+        "dán băng dính",
+        "chống chế"
+      ],
+      "emotional_polarity": "amused",
+      "intensity": 4,
+      "category": "fact_science",
+      "preferred_situation": "BIG_BRAIN_LOGIC",
+      "cooldown_s": 25.0
+    },
+    "meme_imagination_spongebob": {
+      "name": "SpongeBob vẽ cầu vồng: Trí tưởng tượng phong phú (Imagination)",
+      "keywords": [
+        "tưởng tượng",
+        "cầu vồng",
+        "ảo tưởng",
+        "mơ mộng",
+        "tự huyễn",
+        "viễn vông"
+      ],
+      "emotional_polarity": "positive",
+      "intensity": 3,
+      "category": "fact_science",
+      "preferred_situation": "BIG_BRAIN_LOGIC",
+      "cooldown_s": 25.0
+    },
+    "meme_domino_effect": {
+      "name": "Hiệu ứng Domino: Chuyện nhỏ dẫn đến thảm họa (Domino Effect)",
+      "keywords": [
+        "domino",
+        "dây chuyền",
+        "hậu quả",
+        "chuyện nhỏ hóa lớn",
+        "toang dây chuyền"
+      ],
+      "emotional_polarity": "chaotic",
+      "intensity": 5,
+      "category": "chaos_disaster",
+      "preferred_situation": "CHAOS_DISASTER",
+      "cooldown_s": 25.0
+    },
+    "meme_whisper_goosebumps": {
+      "name": "Thì thầm vào tai nổi da gà sởn gai ốc (Whisper Goosebumps)",
+      "keywords": [
+        "thì thầm",
+        "sởn gai ốc",
+        "nổi da gà",
+        "kinh hoàng",
+        "sốc",
+        "chấn động"
+      ],
+      "emotional_polarity": "shocked",
+      "intensity": 4,
+      "category": "shock_plot_twist",
+      "preferred_situation": "SHOCK_PLOT_TWIST",
+      "cooldown_s": 25.0
+    },
+    "meme_say_the_line_bart": {
+      "name": "Cả lớp ép Bart nói câu cửa miệng chán nản (Say The Line Bart)",
+      "keywords": [
+        "nói lại câu cũ",
+        "nhàm chán",
+        "bị ép",
+        "ngán ngẩm",
+        "mệt mỏi",
+        "cạn lời"
+      ],
+      "emotional_polarity": "sad",
+      "intensity": 4,
+      "category": "speechless_facepalm",
+      "preferred_situation": "HELPLESS_FACEPALM_CRINGE",
+      "cooldown_s": 25.0
+    },
+    "meme_who_killed_hannibal": {
+      "name": "Bắn chết rồi quay lại hỏi ai đã làm (Who Killed Hannibal)",
+      "keywords": [
+        "tự bắn tự hỏi",
+        "đổ vạ",
+        "vừa ăn cướp vừa la làng",
+        "giả nai",
+        "thủ phạm"
+      ],
+      "emotional_polarity": "sarcastic",
+      "intensity": 5,
+      "category": "roast_sarcasm",
+      "preferred_situation": "ROAST_SARCASM_ATTACK",
+      "cooldown_s": 25.0
+    },
+    "meme_cmon_do_something": {
+      "name": "Lấy que chọc sinh vật: Làm gì đi chứ! (C'mon Do Something)",
+      "keywords": [
+        "làm gì đi",
+        "bất động",
+        "chờ đợi",
+        "sốt ruột",
+        "chọc ngoáy",
+        "bất lực"
+      ],
+      "emotional_polarity": "annoyed",
+      "intensity": 4,
+      "category": "speechless_facepalm",
+      "preferred_situation": "HELPLESS_FACEPALM_CRINGE",
+      "cooldown_s": 25.0
+    },
+    "meme_undertaker_behind_aj": {
+      "name": "Undertaker mỉm cười sừng sững sau lưng (Undertaker Behind)",
+      "keywords": [
+        "sau lưng",
+        "nguy hiểm rình rập",
+        "tai họa ập đến",
+        "sắp toang",
+        "bất ngờ",
+        "đằng sau"
+      ],
+      "emotional_polarity": "menacing",
+      "intensity": 5,
+      "category": "shock_plot_twist",
+      "preferred_situation": "SHOCK_PLOT_TWIST",
+      "cooldown_s": 25.0
+    },
+    "meme_grandma_finds_internet": {
+      "name": "Bà lão ngơ ngác trước máy tính (Grandma Finds Internet)",
+      "keywords": [
+        "mù công nghệ",
+        "ngơ ngác",
+        "người già",
+        "khó hiểu",
+        "bối rối",
+        "lạc hậu"
+      ],
+      "emotional_polarity": "confused",
+      "intensity": 3,
+      "category": "question_confusion",
+      "preferred_situation": "CONFUSION_WTF_INQUIRY",
+      "cooldown_s": 25.0
+    },
+    "meme_blank_nut_button": {
+      "name": "Bàn tay đập mạnh vào nút xanh dứt khoát (Nut Button)",
+      "keywords": [
+        "đập nút",
+        "chốt đơn",
+        "dứt khoát",
+        "quyết định ngay",
+        "không chần chừ"
+      ],
+      "emotional_polarity": "energetic",
+      "intensity": 5,
+      "category": "funny_troll_laugh",
+      "preferred_situation": "HYSTERICAL_LAUGH",
+      "cooldown_s": 25.0
+    },
+    "meme_two_paths_castle": {
+      "name": "Hai lối đi: Lâu đài ánh sáng vs U ám đen tối (Two Paths)",
+      "keywords": [
+        "lựa chọn",
+        "hai con đường",
+        "ánh sáng và bóng tối",
+        "ngã rẽ cuộc đời",
+        "phân vân"
+      ],
+      "emotional_polarity": "philosophical",
+      "intensity": 4,
+      "category": "fact_science",
+      "preferred_situation": "BIG_BRAIN_LOGIC",
+      "cooldown_s": 25.0
+    },
+    "meme_where_banana_monkey": {
+      "name": "Hai con đười ươi: Chuối đâu rồi? (Where Banana)",
+      "keywords": [
+        "đâu rồi",
+        "tìm kiếm",
+        "biến mất",
+        "ngơ ngác",
+        "hỏi chấm",
+        "mất tiêu"
+      ],
+      "emotional_polarity": "confused",
+      "intensity": 3,
+      "category": "question_confusion",
+      "preferred_situation": "CONFUSION_WTF_INQUIRY",
+      "cooldown_s": 25.0
+    },
+    "meme_baby_yoda_soup": {
+      "name": "Baby Yoda cầm bát húp súp ngây thơ (Baby Yoda Soup)",
+      "keywords": [
+        "húp súp",
+        "ngây thơ",
+        "đáng yêu",
+        "vô tội",
+        "ngắm nhìn",
+        "dễ thương"
+      ],
+      "emotional_polarity": "cute",
+      "intensity": 3,
+      "category": "wholesome_cute",
+      "preferred_situation": "WHOLESOME",
+      "cooldown_s": 25.0
+    },
+    "meme_the_rock_driving": {
+      "name": "The Rock đang lái xe quay ngoắt lại sửng sốt (The Rock Driving)",
+      "keywords": [
+        "quay lại nhìn",
+        "sửng sốt",
+        "sốc",
+        "ngỡ ngàng",
+        "bật ngửa",
+        "nói gì cơ"
+      ],
+      "emotional_polarity": "shocked",
+      "intensity": 5,
+      "category": "shock_plot_twist",
+      "preferred_situation": "SHOCK_PLOT_TWIST",
+      "cooldown_s": 25.0
+    },
+    "meme_im_the_captain_now": {
+      "name": "Nhìn vào mắt tao: Giờ tao mới là thuyền trưởng (Captain Now)",
+      "keywords": [
+        "chiếm quyền",
+        "thuyền trưởng",
+        "bản lĩnh",
+        "nắm quyền lực",
+        "ra lệnh",
+        "uy tín"
+      ],
+      "emotional_polarity": "commanding",
+      "intensity": 5,
+      "category": "cool_gigachad",
+      "preferred_situation": "CHAD_RESPECT_FLEX",
+      "cooldown_s": 25.0
+    },
+    "meme_the_scroll_of_truth": {
+      "name": "Cuộn giấy sự thật ném đi vì cay cú (Scroll Of Truth)",
+      "keywords": [
+        "sự thật mất lòng",
+        "cay cú",
+        "ném đi",
+        "không chấp nhận",
+        "chối bỏ sự thật"
+      ],
+      "emotional_polarity": "sarcastic",
+      "intensity": 5,
+      "category": "roast_sarcasm",
+      "preferred_situation": "ROAST_SARCASM_ATTACK",
+      "cooldown_s": 25.0
+    },
+    "meme_marked_safe_from": {
+      "name": "Đã đánh dấu an toàn khỏi thảm họa này (Marked Safe From)",
+      "keywords": [
+        "đánh dấu an toàn",
+        "thoát nạn",
+        "may quá",
+        "né được",
+        "không liên quan"
+      ],
+      "emotional_polarity": "amused",
+      "intensity": 3,
+      "category": "funny_troll_laugh",
+      "preferred_situation": "HYSTERICAL_LAUGH",
+      "cooldown_s": 25.0
+    },
+    "meme_running_away_balloon": {
+      "name": "Đang chạy trốn thì bị con quái níu giữ lại (Running Away Balloon)",
+      "keywords": [
+        "bị níu kéo",
+        "không thoát được",
+        "ngáng đường",
+        "trở ngại",
+        "bế tắc",
+        "ôm chặt"
+      ],
+      "emotional_polarity": "sad",
+      "intensity": 4,
+      "category": "speechless_facepalm",
+      "preferred_situation": "HELPLESS_FACEPALM_CRINGE",
+      "cooldown_s": 25.0
+    },
+    "meme_two_buttons_choice": {
+      "name": "Đổ mồ hôi phân vân giữa hai nút bấm (Two Buttons)",
+      "keywords": [
+        "khó chọn",
+        "phân vân",
+        "đổ mồ hôi",
+        "lưỡng lự",
+        "tiến thoái lưỡng nan",
+        "bấm nút"
+      ],
+      "emotional_polarity": "anxious",
+      "intensity": 5,
+      "category": "question_confusion",
+      "preferred_situation": "CONFUSION_WTF_INQUIRY",
+      "cooldown_s": 25.0
+    },
+    "meme_bugs_bunny_communist": {
+      "name": "Bugs Bunny xòe tay: Của chúng ta! (Our Meme)",
+      "keywords": [
+        "của chúng ta",
+        "nhận vơ",
+        "xài chung",
+        "cướp công",
+        "tấu hài",
+        "của chung"
+      ],
+      "emotional_polarity": "amused",
+      "intensity": 4,
+      "category": "funny_troll_laugh",
+      "preferred_situation": "HYSTERICAL_LAUGH",
+      "cooldown_s": 25.0
+    },
+    "meme_bernie_once_again_asking": {
+      "name": "Bernie Sanders: Lại đến xin sự giúp đỡ (Once Again Asking)",
+      "keywords": [
+        "xin giúp đỡ",
+        "lại đến",
+        "khẩn khoản",
+        "nhờ vả",
+        "mặt dày",
+        "cầu xin"
+      ],
+      "emotional_polarity": "humble",
+      "intensity": 3,
+      "category": "speechless_facepalm",
+      "preferred_situation": "HELPLESS_FACEPALM_CRINGE",
+      "cooldown_s": 25.0
+    },
+    "meme_success_kid": {
+      "name": "Cậu bé nắm đấm ăn mừng thành công (Success Kid)",
+      "keywords": [
+        "thành công",
+        "ăn mừng",
+        "chiến thắng",
+        "đỉnh cao",
+        "hên quá",
+        "tuyệt vời"
+      ],
+      "emotional_polarity": "positive",
+      "intensity": 5,
+      "category": "cool_gigachad",
+      "preferred_situation": "CHAD_RESPECT_FLEX",
+      "cooldown_s": 25.0
+    },
+    "meme_hard_to_swallow_pills": {
+      "name": "Viên thuốc khó nuốt: Sự thật cay đắng phũ phàng (Hard To Swallow)",
+      "keywords": [
+        "sự thật phũ phàng",
+        "khó nuốt",
+        "cay đắng",
+        "phải chấp nhận",
+        "bóc mẽ",
+        "chát chúa"
+      ],
+      "emotional_polarity": "serious",
+      "intensity": 5,
+      "category": "roast_sarcasm",
+      "preferred_situation": "ROAST_SARCASM_ATTACK",
+      "cooldown_s": 25.0
+    },
+    "meme_grumpy_cat_no": {
+      "name": "Mèo Grumpy mặt quạu cáu kỉnh: KHÔNG! (Grumpy Cat)",
+      "keywords": [
+        "không",
+        "mặt quạu",
+        "từ chối",
+        "khó chịu",
+        "cáu kỉnh",
+        "ghét bỏ",
+        "bực bội"
+      ],
+      "emotional_polarity": "negative",
+      "intensity": 5,
+      "category": "speechless_facepalm",
+      "preferred_situation": "HELPLESS_FACEPALM_CRINGE",
+      "cooldown_s": 25.0
+    },
+    "meme_x_x_everywhere": {
+      "name": "Buzz Lightyear: Đi đâu cũng thấy toàn là... (Everywhere)",
+      "keywords": [
+        "khắp mọi nơi",
+        "đi đâu cũng gặp",
+        "tràn ngập",
+        "nhan nhản",
+        "chỉ trỏ"
+      ],
+      "emotional_polarity": "observant",
+      "intensity": 3,
+      "category": "fact_science",
+      "preferred_situation": "BIG_BRAIN_LOGIC",
+      "cooldown_s": 25.0
+    },
+    "meme_philosoraptor_thinking": {
+      "name": "Khủng long chống cằm suy ngẫm triết lý (Philosoraptor)",
+      "keywords": [
+        "triết học",
+        "nghĩ sâu",
+        "nghịch lý",
+        "suy ngẫm",
+        "đặt câu hỏi",
+        "thông thái"
+      ],
+      "emotional_polarity": "philosophical",
+      "intensity": 3,
+      "category": "fact_science",
+      "preferred_situation": "BIG_BRAIN_LOGIC",
+      "cooldown_s": 25.0
+    },
+    "meme_conspiracy_keanu": {
+      "name": "Keanu Reeves hoang mang: Nếu điều đó là thật thì sao? (Conspiracy Keanu)",
+      "keywords": [
+        "hoang mang",
+        "nếu là thật",
+        "suy đoán",
+        "bất an",
+        "kinh ngạc",
+        "nghi vấn"
+      ],
+      "emotional_polarity": "shocked",
+      "intensity": 4,
+      "category": "question_confusion",
+      "preferred_situation": "CONFUSION_WTF_INQUIRY",
+      "cooldown_s": 25.0
+    },
+    "meme_yall_got_any_more": {
+      "name": "Gãi cổ hỏi: Còn thứ đó nữa không vậy? (Y'all Got Any More)",
+      "keywords": [
+        "thèm thuồng",
+        "nghiện",
+        "còn không",
+        "gãi cổ",
+        "hỏi xin",
+        "hết thuốc chữa"
+      ],
+      "emotional_polarity": "humorous",
+      "intensity": 4,
+      "category": "funny_troll_laugh",
+      "preferred_situation": "HYSTERICAL_LAUGH",
+      "cooldown_s": 25.0
+    },
+    "meme_lenny_0_days_without": {
+      "name": "Lenny Simpsons: 0 ngày không xảy ra sự cố (0 Days Without)",
+      "keywords": [
+        "0 ngày",
+        "lại xảy ra",
+        "không ngày nào yên",
+        "quen rồi",
+        "ngán ngẩm",
+        "thất bại liên tục"
+      ],
+      "emotional_polarity": "sad",
+      "intensity": 4,
+      "category": "speechless_facepalm",
+      "preferred_situation": "HELPLESS_FACEPALM_CRINGE",
+      "cooldown_s": 25.0
+    },
+    "meme_overly_attached_girlfriend": {
+      "name": "Bạn gái mắt trợn tròn bám riết không buông (Attached Girlfriend)",
+      "keywords": [
+        "bám riết",
+        "trợn tròn mắt",
+        "kinh dị",
+        "kiểm soát",
+        "sợ hãi",
+        "ám ảnh"
+      ],
+      "emotional_polarity": "obsessive",
+      "intensity": 5,
+      "category": "chaos_disaster",
+      "preferred_situation": "CHAOS_DISASTER",
+      "cooldown_s": 25.0
+    },
+    "meme_drake_hotline_choice": {
+      "name": "Drake chê bai bên này và ưng ý bên kia (Drake Hotline Bling)",
+      "keywords": [
+        "chê bai",
+        "đồng ý",
+        "lựa chọn đúng đắn",
+        "ưa thích",
+        "so sánh",
+        "drake"
+      ],
+      "emotional_polarity": "decisive",
+      "intensity": 4,
+      "category": "fact_science",
+      "preferred_situation": "BIG_BRAIN_LOGIC",
+      "cooldown_s": 25.0
+    },
+    "meme_evil_toddler": {
+      "name": "Đứa bé cười nham hiểm trên bãi biển (Evil Toddler)",
+      "keywords": [
+        "nham hiểm",
+        "cười hiểm ác",
+        "âm mưu",
+        "nghịch ác",
+        "đắc ý",
+        "thâm hiểm"
+      ],
+      "emotional_polarity": "evil",
+      "intensity": 4,
+      "category": "roast_sarcasm",
+      "preferred_situation": "ROAST_SARCASM_ATTACK",
+      "cooldown_s": 25.0
+    },
+    "meme_condescending_wonka": {
+      "name": "Willy Wonka: Hãy kể tiếp đi, tôi đang lắng nghe này (Condescending Wonka)",
+      "keywords": [
+        "hãy kể tiếp đi",
+        "tôi đang nghe",
+        "chém gió tiếp đi",
+        "mỉa mai",
+        "khinh bỉ",
+        "cà khịa"
+      ],
+      "emotional_polarity": "sarcastic",
+      "intensity": 5,
+      "category": "roast_sarcasm",
+      "preferred_situation": "ROAST_SARCASM_ATTACK",
+      "cooldown_s": 25.0
+    },
+    "meme_zoidberg_why_not": {
+      "name": "Bác sĩ Zoidberg: Tại sao không phải là Zoidberg? (Why Not Zoidberg?)",
+      "keywords": [
+        "tự ứng cử",
+        "lạc lõng",
+        "tại sao không",
+        "thất bại",
+        "tự tin ngáo ngơ"
+      ],
+      "emotional_polarity": "amused",
+      "intensity": 3,
+      "category": "funny_troll_laugh",
+      "preferred_situation": "HYSTERICAL_LAUGH",
+      "cooldown_s": 25.0
+    },
+    "meme_shut_up_take_my_money": {
+      "name": "Fry: Cầm tiền đi và im miệng lại! (Shut Up Take My Money)",
+      "keywords": [
+        "cầm tiền đi",
+        "mua ngay",
+        "chốt đơn",
+        "không cần thối",
+        "chịu chi",
+        "hào phóng"
+      ],
+      "emotional_polarity": "positive",
+      "intensity": 5,
+      "category": "cool_gigachad",
+      "preferred_situation": "CHAD_RESPECT_FLEX",
+      "cooldown_s": 25.0
+    },
+    "meme_scumbag_steve": {
+      "name": "Scumbag Steve: Thanh niên sống bẩn vô ý thức (Scumbag Steve)",
+      "keywords": [
+        "sống bẩn",
+        "vô ý thức",
+        "ăn chực",
+        "lừa lọc",
+        "chơi xấu",
+        "mất nết"
+      ],
+      "emotional_polarity": "negative",
+      "intensity": 5,
+      "category": "roast_sarcasm",
+      "preferred_situation": "ROAST_SARCASM_ATTACK",
+      "cooldown_s": 25.0
+    },
+    "meme_am_i_the_only_one_around": {
+      "name": "Walter: Chỉ có mình tôi ở đây là có ý thức à? (Am I The Only One)",
+      "keywords": [
+        "rút súng",
+        "bực mình",
+        "vô ý thức",
+        "chỉ có mình tôi",
+        "tức điên",
+        "nổi cáu"
+      ],
+      "emotional_polarity": "aggressive",
+      "intensity": 5,
+      "category": "roast_sarcasm",
+      "preferred_situation": "ROAST_SARCASM_ATTACK",
+      "cooldown_s": 25.0
+    },
+    "meme_matrix_morpheus_what_if": {
+      "name": "Morpheus: Sẽ ra sao nếu tôi nói với bạn rằng... (What If I Told You)",
+      "keywords": [
+        "sự thật chấn động",
+        "vạch trần",
+        "sẽ ra sao nếu",
+        "ma trận",
+        "thức tỉnh",
+        "khai sáng"
+      ],
+      "emotional_polarity": "serious",
+      "intensity": 4,
+      "category": "fact_science",
+      "preferred_situation": "BIG_BRAIN_LOGIC",
+      "cooldown_s": 25.0
+    },
+    "meme_good_guy_greg": {
+      "name": "Good Guy Greg: Người anh em thiện lành tốt bụng (Good Guy Greg)",
+      "keywords": [
+        "thiện lành",
+        "tốt bụng",
+        "người anh em tốt",
+        "tử tế",
+        "biết điều",
+        "đáng nể"
+      ],
+      "emotional_polarity": "positive",
+      "intensity": 4,
+      "category": "cool_gigachad",
+      "preferred_situation": "CHAD_RESPECT_FLEX",
+      "cooldown_s": 25.0
+    },
+    "meme_first_world_problems_woman": {
+      "name": "Khóc ròng vì những vấn đề vặt vãnh (First World Problems)",
+      "keywords": [
+        "than vãn",
+        "khóc lóc",
+        "tiểu thư",
+        "chuyện cỏn con",
+        "làm quá",
+        "yếu đuối"
+      ],
+      "emotional_polarity": "sad",
+      "intensity": 3,
+      "category": "speechless_facepalm",
+      "preferred_situation": "HELPLESS_FACEPALM_CRINGE",
+      "cooldown_s": 25.0
+    },
+    "meme_xzibit_yo_dawg": {
+      "name": "Xzibit: Nghe nói bạn thích thứ này nên tôi... (Yo Dawg)",
+      "keywords": [
+        "lồng ghép",
+        "thích quá hóa rồ",
+        "nhồi nhét",
+        "quá đà",
+        "hài hước",
+        "độ chế"
+      ],
+      "emotional_polarity": "amused",
+      "intensity": 4,
+      "category": "funny_troll_laugh",
+      "preferred_situation": "HYSTERICAL_LAUGH",
+      "cooldown_s": 25.0
+    },
+    "meme_hard_work_sweat_climb": {
+      "name": "Hai người trên xe buýt: Kẻ u tối người rạng rỡ (Two Guys Bus)",
+      "keywords": [
+        "hai góc nhìn",
+        "lạc quan và bi quan",
+        "tâm trạng",
+        "góc nhìn cuộc sống"
+      ],
+      "emotional_polarity": "philosophical",
+      "intensity": 4,
+      "category": "fact_science",
+      "preferred_situation": "BIG_BRAIN_LOGIC",
+      "cooldown_s": 25.0
+    },
+    "meme_so_youre_telling_me": {
+      "name": "Ý bạn là chuyện đó có thật á? (Skeptical Third World)",
+      "keywords": [
+        "thật không",
+        "nghi ngờ",
+        "chém gió",
+        "khó tin",
+        "hỏi chấm",
+        "bất ngờ"
+      ],
+      "emotional_polarity": "confused",
+      "intensity": 4,
+      "category": "question_confusion",
+      "preferred_situation": "CONFUSION_WTF_INQUIRY",
+      "cooldown_s": 25.0
+    },
+    "meme_evil_toddler_baby": {
+      "name": "Đứa bé cười nham hiểm trên bãi cát (Evil Baby)",
+      "keywords": [
+        "nham hiểm",
+        "cười gian",
+        "nghịch ác",
+        "âm mưu",
+        "đắc chí",
+        "tinh ranh"
+      ],
+      "emotional_polarity": "evil",
+      "intensity": 4,
+      "category": "roast_sarcasm",
+      "preferred_situation": "ROAST_SARCASM_ATTACK",
+      "cooldown_s": 25.0
+    },
+    "meme_look_at_all_these_chickens": {
+      "name": "Bé gái nhìn đàn ngỗng: Nhìn mấy con gà này kìa! (All These Chickens)",
+      "keywords": [
+        "ngây ngô",
+        "nhầm lẫn",
+        "tấu hài",
+        "ngáo ngơ",
+        "hài hước",
+        "dễ thương"
+      ],
+      "emotional_polarity": "amused",
+      "intensity": 3,
+      "category": "funny_troll_laugh",
+      "preferred_situation": "HYSTERICAL_LAUGH",
+      "cooldown_s": 25.0
+    },
+    "meme_george_bush_whisper_shock": {
+      "name": "Thì thầm tin sét đánh ngang tai ngỡ ngàng (Bush Whisper)",
+      "keywords": [
+        "sét đánh ngang tai",
+        "sốc",
+        "chết lặng",
+        "kinh hoàng",
+        "tin dữ",
+        "đứng hình"
+      ],
+      "emotional_polarity": "shocked",
+      "intensity": 5,
+      "category": "shock_plot_twist",
+      "preferred_situation": "SHOCK_PLOT_TWIST",
+      "cooldown_s": 25.0
+    }
+  },
+  "total_memes": 82
+}
